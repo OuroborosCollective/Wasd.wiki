@@ -1,25 +1,133 @@
-# Systems Architecture: The Machine Heart
+# Areloria WASD Systems Architecture
 
-Areloria's architecture is optimized for 10Hz deterministic simulation.
+> Auto-generated architecture overview
 
-## 1. The 10Hz World Tick
-The authoritative engine heart beats exactly every 100ms.
-- All logic (Combat, Loot, NPC Brains, Economy) is synchronized to this tick.
-- No action happens "between" ticks.
+## System Diagram
 
-## 2. Chunk System
-The world is divided into **64x64 grids** called Chunks.
-- Chunks handle local physics, entity visibility, and terrain adapters.
-- Biomes act as natural boundaries for procedural generation.
+```mermaid
+graph TD
+    subgraph "Server (@wasd/server)"
+        S_AIService["A I Service"]
+        S_OracleEndpoint["Oracle Endpoint"]
+        S_EditorRoutes["Editor Routes"]
+        S_AdminContentRoute["Admin Content Route"]
+        S_AdminRoute["Admin Route"]
+        S_AgoraRoute["Agora Route"]
+        S_AreOracleRoute["Are Oracle Route"]
+        S_AreReplayRoute["Are Replay Route"]
+        S_AreShadowLogRoute["Are Shadow Log Route"]
+        S_AreValidationRoute["Are Validation Route"]
+        S_AssetBrainRoute["Asset Brain Route"]
+        S_AssetPipelineRoute["Asset Pipeline Route"]
+        S_AuctionRoute["Auction Route"]
+        S_AuthRoute["Auth Route"]
+        S_CharacterRoute["Character Route"]
+        S_ChatRoute["Chat Route"]
+        S_Client2dAssetUploadRoute["Client2d Asset Upload Route"]
+        S_CollectiveIngressRoute["Collective Ingress Route"]
+        S_EditorRoutes["Editor Routes"]
+        S_FinanceRoute["Finance Route"]
+    end
 
-## 3. The Heuristic World Brain (13-Point Model)
-A meta-layer that monitors the world state and triggers events.
-- **4 World Points**: Resource levels, population density, conflict intensity, environmental health.
-- **4 Interpretation Points**: Political tension, market stability, religious fervor, cultural shift.
-- **4 Dynamic Points**: Imminent threats, emergent opportunities, historical echoes, oracle resonance.
-- **1 Center**: The Aggregator that synthesizes all points into a global "Directives" vector.
+    subgraph "Client 2D (@wasd/client-2d)"
+        C_App["App"]
+        C_ArelorianStitchHud["Arelorian Stitch Hud"]
+        C_CyberZenLoginGate["Cyber Zen Login Gate"]
+        C_DeterministicWorldIsoApp["Deterministic World Iso App"]
+        C_KenneyUiLiveSkinBadge["Kenney Ui Live Skin Badge"]
+        C_LiveRealityBridge["Live Reality Bridge"]
+        C_MobileMovePad["Mobile Move Pad"]
+        C_PixiModuleInspector["Pixi Module Inspector"]
+        C_ViewportController["Viewport Controller"]
+        C_WorldHeartMonitor["World Heart Monitor"]
+        C_AssetManifest["Asset Manifest"]
+        C_Bootconfig["Boot.config"]
+        C_Index["Index"]
+        C_CameraLogic["Camera Logic"]
+        C_Client2dBootstrap["Client2d Bootstrap"]
+    end
 
-## 4. Layered Simulation
-- **Watchdogs**: Monitor anomalies and thresholds.
-- **Brains**: Global interpretation and dynamic state processing.
-- **Plexity**: Dictates entity weight and simulation priority.
+    subgraph "Shared (@wasd/shared)"
+        P_AREEngineBox["A R E Engine Box"]
+        P_FixedPoint["Fixed Point"]
+        P_GuildSovereigntyEngine["Guild Sovereignty Engine"]
+        P_AreTime["Are Time"]
+        P_AREStateCompiler["A R E State Compiler"]
+        P_Index["Index"]
+        P_Constants["Constants"]
+        P_AREEngineBox["A R E Engine Box"]
+        P_Index["Index"]
+        P_FixedPoint["Fixed Point"]
+    end
+```
+
+## Runtime Architecture
+
+```
+Browser Client (3D/2D)
+         │
+         ▼
+    Nginx Gateway
+         │
+         ▼
+   WebSocket Server (10Hz)
+         │
+    ┌────┴────┐
+    ▼         ▼
+ Game Loop  Persistence
+ (WorldTick) (Supabase/Redis)
+```
+
+## Key Systems
+
+### WorldTick (10Hz Simulation)
+
+- **File**: `server/src/core/WorldTick.ts`
+- **Cadence**: 100ms per tick
+- **Responsibility**: Advances simulation, processes events, broadcasts state
+
+### ARE Determinism Gate
+
+- **Files**: `server/src/core/determinism/*.ts`
+- **Responsibility**: Enforce deterministic simulation (no Math.random, Date.now in sim paths)
+
+### Manifest System
+
+- **Files**: `server/src/core/manifest/*.ts`
+- **Responsibility**: Deterministic state hash chain for client sync
+
+### WebSocket Networking
+
+- **File**: `server/src/networking/WebSocketServer.ts`
+- **Responsibility**: Real-time player communication
+
+## Module Overview
+
+| Layer | Modules |
+|-------|--------|
+| Server | 932 |
+| Client 2D | 189 |
+| Shared | 41 |
+
+### Server Architecture
+
+#### /server
+
+| Module | Exports |
+|--------|---------|
+| A I Service | 1 |
+| Oracle Endpoint | 0 |
+| Editor Routes | 1 |
+| Admin Content Route | 1 |
+| Admin Route | 1 |
+| Agora Route | 1 |
+| Are Oracle Route | 1 |
+| Are Replay Route | 1 |
+| Are Shadow Log Route | 1 |
+| Are Validation Route | 1 |
+
+*... and 922 more*
+
+---
+
+**Generated**: 2026-06-04T20:40:21.897Z

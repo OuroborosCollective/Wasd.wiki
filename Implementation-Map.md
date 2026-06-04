@@ -1,79 +1,98 @@
-# Implementation Map
+# Areloria WASD Module Map
 
-Tags: `implementation`, `code-map`, `agent-anchor`, `architecture`
-Status: `living-index`
+> Auto-generated module overview
 
-This page maps Areloria theory and wiki terms to actual repository paths.
+## Module Summary
 
-Use it to keep [[ARE Logic Core|ARE-Logic-Core]] and shipped code aligned.
+| Layer | Module Count |
+|-------|-------------|
+| Server | 932 |
+| Client 2D | 189 |
+| Shared | 41 |
+
+## System Graph
+
+```mermaid
+graph TD
+    subgraph "Server (@wasd/server)"
+        S_AIService["A I Service"]
+        S_OracleEndpoint["Oracle Endpoint"]
+        S_EditorRoutes["Editor Routes"]
+        S_AdminContentRoute["Admin Content Route"]
+        S_AdminRoute["Admin Route"]
+        S_AgoraRoute["Agora Route"]
+        S_AreOracleRoute["Are Oracle Route"]
+        S_AreReplayRoute["Are Replay Route"]
+        S_AreShadowLogRoute["Are Shadow Log Route"]
+        S_AreValidationRoute["Are Validation Route"]
+        S_AssetBrainRoute["Asset Brain Route"]
+        S_AssetPipelineRoute["Asset Pipeline Route"]
+        S_AuctionRoute["Auction Route"]
+        S_AuthRoute["Auth Route"]
+        S_CharacterRoute["Character Route"]
+        S_ChatRoute["Chat Route"]
+        S_Client2dAssetUploadRoute["Client2d Asset Upload Route"]
+        S_CollectiveIngressRoute["Collective Ingress Route"]
+        S_EditorRoutes["Editor Routes"]
+        S_FinanceRoute["Finance Route"]
+    end
+
+    subgraph "Client 2D (@wasd/client-2d)"
+        C_App["App"]
+        C_ArelorianStitchHud["Arelorian Stitch Hud"]
+        C_CyberZenLoginGate["Cyber Zen Login Gate"]
+        C_DeterministicWorldIsoApp["Deterministic World Iso App"]
+        C_KenneyUiLiveSkinBadge["Kenney Ui Live Skin Badge"]
+        C_LiveRealityBridge["Live Reality Bridge"]
+        C_MobileMovePad["Mobile Move Pad"]
+        C_PixiModuleInspector["Pixi Module Inspector"]
+        C_ViewportController["Viewport Controller"]
+        C_WorldHeartMonitor["World Heart Monitor"]
+        C_AssetManifest["Asset Manifest"]
+        C_Bootconfig["Boot.config"]
+        C_Index["Index"]
+        C_CameraLogic["Camera Logic"]
+        C_Client2dBootstrap["Client2d Bootstrap"]
+    end
+
+    subgraph "Shared (@wasd/shared)"
+        P_AREEngineBox["A R E Engine Box"]
+        P_FixedPoint["Fixed Point"]
+        P_GuildSovereigntyEngine["Guild Sovereignty Engine"]
+        P_AreTime["Are Time"]
+        P_AREStateCompiler["A R E State Compiler"]
+        P_Index["Index"]
+        P_Constants["Constants"]
+        P_AREEngineBox["A R E Engine Box"]
+        P_Index["Index"]
+        P_FixedPoint["Fixed Point"]
+    end
+```
+
+## Server Modules
+
+### server/src
+
+| Module | Path |
+|--------|------|
+| A I Service | `/server/src/ai/services/AIService.ts` |
+| Oracle Endpoint | `/server/src/api/OracleEndpoint.ts` |
+| Editor Routes | `/server/src/api/admin/editorRoutes.ts` |
+| Admin Content Route | `/server/src/api/adminContentRoute.ts` |
+| Admin Route | `/server/src/api/adminRoute.ts` |
+| Agora Route | `/server/src/api/agoraRoute.ts` |
+| Are Oracle Route | `/server/src/api/areOracleRoute.ts` |
+| Are Replay Route | `/server/src/api/areReplayRoute.ts` |
+| Are Shadow Log Route | `/server/src/api/areShadowLogRoute.ts` |
+| Are Validation Route | `/server/src/api/areValidationRoute.ts` |
+| Asset Brain Route | `/server/src/api/assetBrainRoute.ts` |
+| Asset Pipeline Route | `/server/src/api/assetPipelineRoute.ts` |
+| Auction Route | `/server/src/api/auctionRoute.ts` |
+| Auth Route | `/server/src/api/authRoute.ts` |
+| Character Route | `/server/src/api/characterRoute.ts` |
+
+*... and 917 more modules*
 
 ---
 
-## Runtime core
-
-| Wiki concept | Repository anchor | Status |
-| --- | --- | --- |
-| [[WorldTick and 10Hz Simulation|WorldTick-and-10Hz-Simulation]] | `server/src/core/WorldTick.ts` | active |
-| WebSocket delivery | `server/src/networking/WebSocketServer.ts` | active |
-| NPC system | `server/src/modules/npc/NPCSystem.ts` | active/evolving |
-| Quest registry | `server/src/modules/quest/QuestRegistry.ts` | active/evolving |
-| Inventory registry | `server/src/modules/inventory/ItemRegistry.ts` | active/evolving |
-
----
-
-## ARE research anchors
-
-| Wiki concept | Repository anchor | Status |
-| --- | --- | --- |
-| [[ARE Logic Core|ARE-Logic-Core]] | `docs/wiki/ARE-Logic-Core.md` | documented |
-| [[ARE-Erdos Attractor Model|ARE-Erdos-Attractor-Model]] | `docs/wiki/ARE-Erdos-Attractor-Model.md` | research blueprint |
-| Kappa grid | future `server/src/core/AREKernel.ts` | planned |
-| Erdos network | future `server/src/core/AREErdosNetwork.ts` | planned |
-| Self-healing | future `server/src/core/SelfHealEngine.ts` | planned/prototype |
-
----
-
-## Client 2D / asset pipeline
-
-| Wiki concept | Repository anchor | Status |
-| --- | --- | --- |
-| [[Asset Forge and 2D Pipeline|Asset-Forge-and-2D-Pipeline]] | `scripts/are-asset-forge.mjs` | active |
-| Stitch frame enrichment | `scripts/enrich-stitch-atlas-frames.mjs` | active |
-| Asset validation | `scripts/validate-client-2d-assets.mjs` | active |
-| Weapon pool extraction | `scripts/extract-2d-weapon-pool.mjs` | active |
-| Asset manifest | `apps/client-2d/public/2d-assets/manifest.json` | active |
-| Pixi prop rendering | `apps/client-2d/src/stackedProps.ts` | active |
-| Client scene | `apps/client-2d/src/CyberZenIsoApp.tsx` | active |
-
----
-
-## CI / deployment / documentation
-
-| Area | Repository anchor | Status |
-| --- | --- | --- |
-| Wiki sync | `.github/workflows/sync-wiki.yml` | active |
-| Wiki sync script | `scripts/sync-wiki.mjs` | active |
-| Client 2D smoke | `.github/workflows/client-2d-build-smoke.yml` | active |
-| Production Docker | `Dockerfile.prod` | active |
-| Deploy path | `/opt/areloria` | deployment convention |
-
----
-
-## Agent edit rules
-
-Before changing code, agents should answer:
-
-1. Which wiki concept is this change tied to?
-2. Which implementation anchor does it modify?
-3. Is it `implemented`, `prototype`, `research` or `planned`?
-4. Does it need a validator, smoke test or deploy check?
-5. Should the wiki be updated in the same PR?
-
----
-
-## See also
-
-- [[Home]]
-- [[Glossary]]
-- [[Agent Index|Agent-Index]]
-- [[Guard and Ops|Guard_and_Ops]]
+**Generated:** 2026-06-04T20:40:21.973Z
