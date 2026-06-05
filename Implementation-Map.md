@@ -7,7 +7,7 @@
 | Layer | Module Count |
 |-------|-------------|
 | Server | 932 |
-| Client 2D | 185 |
+| Client 2D | 188 |
 | Shared | 41 |
 
 ## System Graph
@@ -38,6 +38,7 @@ graph TD
     end
 
     subgraph "Client 2D (@wasd/client-2d)"
+        C_AREHeartbeatPanel["A R E Heartbeat Panel"]
         C_App["App"]
         C_ArelorianStitchHud["Arelorian Stitch Hud"]
         C_CyberZenLoginGate["Cyber Zen Login Gate"]
@@ -45,14 +46,13 @@ graph TD
         C_KenneyUiLiveSkinBadge["Kenney Ui Live Skin Badge"]
         C_LiveRealityBridge["Live Reality Bridge"]
         C_MobileMovePad["Mobile Move Pad"]
+        C_ModuleRegistry["Module Registry"]
+        C_ModuleRegistryPanel["Module Registry Panel"]
         C_PixiModuleInspector["Pixi Module Inspector"]
         C_ViewportController["Viewport Controller"]
         C_WorldHeartMonitor["World Heart Monitor"]
         C_AssetManifest["Asset Manifest"]
         C_Bootconfig["Boot.config"]
-        C_Index["Index"]
-        C_CameraLogic["Camera Logic"]
-        C_Client2dBootstrap["Client2d Bootstrap"]
     end
 
     subgraph "Shared (@wasd/shared)"
@@ -95,4 +95,4 @@ graph TD
 
 ---
 
-**Generated:** 2026-06-05T10:38:35.014Z
+**Generated:** 2026-06-05T11:53:44.297Z
