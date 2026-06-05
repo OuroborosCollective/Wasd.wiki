@@ -2,6 +2,7 @@
 
 *Last 26 changes*
 
+- **replace quest guild faction previews with live snapshot data (#1692)** — `2026-06-05`
 - **add dry-run workshop with risk and rollback plan (#1691)** — `2026-06-05`
 - **use ESM import for Express Router** — `2026-06-05`
 - **expose live heartbeat snapshot to 2D client (#1690)** — `2026-06-05`
@@ -16,7 +17,6 @@
 - **remove legacy DebugHud** — `2026-06-05`
 - **remove legacy GameBoot** — `2026-06-05`
 - **refresh roadmap to release status (#1687)** — `2026-06-05`
-- **refresh implementation plan for current runtime** — `2026-06-05`
 
 ---
 *Full changelog auto-generated from git history*
