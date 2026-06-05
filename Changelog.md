@@ -1,7 +1,8 @@
 ## Recent Changes
 
-*Last 23 changes*
+*Last 24 changes*
 
+- **add AI skills for quest persistence ops and VPS automation (#1702)** — `2026-06-05`
 - **activate production quest persistence verification (#1701)** — `2026-06-05`
 - **add quest state backup policy (#1700)** — `2026-06-05`
 - **Merge branch 'main' into chore/quest-add-backup-policy** — `2026-06-05`
@@ -16,7 +17,6 @@
 - **enable Sharp pixel skill for Stitch asset imports** — `2026-06-05`
 - **classify stitch asset warnings** — `2026-06-05`
 - **filter cozy keyboard glyph props** — `2026-06-05`
-- **persist player quest state (#1695)** — `2026-06-05`
 
 ---
 *Full changelog auto-generated from git history*
