@@ -1,7 +1,8 @@
 ## Recent Changes
 
-*Last 24 changes*
+*Last 23 changes*
 
+- **activate production quest persistence verification (#1701)** — `2026-06-05`
 - **add quest state backup policy (#1700)** — `2026-06-05`
 - **Merge branch 'main' into chore/quest-add-backup-policy** — `2026-06-05`
 - **add db-backed quest persistence adapter (#1699)** — `2026-06-05`
@@ -16,7 +17,6 @@
 - **classify stitch asset warnings** — `2026-06-05`
 - **filter cozy keyboard glyph props** — `2026-06-05`
 - **persist player quest state (#1695)** — `2026-06-05`
-- **persist player quest state** — `2026-06-05`
 
 ---
 *Full changelog auto-generated from git history*
