@@ -6,8 +6,8 @@
 
 | Layer | Module Count |
 |-------|-------------|
-| Server | 935 |
-| Client 2D | 188 |
+| Server | 941 |
+| Client 2D | 189 |
 | Shared | 41 |
 
 ## System Graph
@@ -49,10 +49,10 @@ graph TD
         C_ModuleRegistry["Module Registry"]
         C_ModuleRegistryPanel["Module Registry Panel"]
         C_PixiModuleInspector["Pixi Module Inspector"]
+        C_SelfHealWorkshopPanel["Self Heal Workshop Panel"]
         C_ViewportController["Viewport Controller"]
         C_WorldHeartMonitor["World Heart Monitor"]
         C_AssetManifest["Asset Manifest"]
-        C_Bootconfig["Boot.config"]
     end
 
     subgraph "Shared (@wasd/shared)"
@@ -91,8 +91,8 @@ graph TD
 | Auth Route | `/server/src/api/authRoute.ts` |
 | Character Route | `/server/src/api/characterRoute.ts` |
 
-*... and 920 more modules*
+*... and 926 more modules*
 
 ---
 
-**Generated:** 2026-06-05T12:21:09.635Z
+**Generated:** 2026-06-05T12:50:56.718Z

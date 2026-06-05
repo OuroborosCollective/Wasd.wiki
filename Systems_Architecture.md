@@ -41,10 +41,10 @@ graph TD
         C_ModuleRegistry["Module Registry"]
         C_ModuleRegistryPanel["Module Registry Panel"]
         C_PixiModuleInspector["Pixi Module Inspector"]
+        C_SelfHealWorkshopPanel["Self Heal Workshop Panel"]
         C_ViewportController["Viewport Controller"]
         C_WorldHeartMonitor["World Heart Monitor"]
         C_AssetManifest["Asset Manifest"]
-        C_Bootconfig["Boot.config"]
     end
 
     subgraph "Shared (@wasd/shared)"
@@ -105,8 +105,8 @@ Browser Client (3D/2D)
 
 | Layer | Modules |
 |-------|--------|
-| Server | 935 |
-| Client 2D | 188 |
+| Server | 941 |
+| Client 2D | 189 |
 | Shared | 41 |
 
 ### Server Architecture
@@ -126,8 +126,8 @@ Browser Client (3D/2D)
 | Are Shadow Log Route | 1 |
 | Are Validation Route | 1 |
 
-*... and 925 more*
+*... and 931 more*
 
 ---
 
-**Generated**: 2026-06-05T12:21:09.568Z
+**Generated**: 2026-06-05T12:50:56.654Z

@@ -1,7 +1,9 @@
 ## Recent Changes
 
-*Last 27 changes*
+*Last 26 changes*
 
+- **add dry-run workshop with risk and rollback plan (#1691)** — `2026-06-05`
+- **use ESM import for Express Router** — `2026-06-05`
 - **expose live heartbeat snapshot to 2D client (#1690)** — `2026-06-05`
 - **verify ARE heartbeat and client boot integration** — `2026-06-05`
 - **connect AREHeartbeatPanel to live server heartbeat** — `2026-06-05`
@@ -15,8 +17,6 @@
 - **remove legacy GameBoot** — `2026-06-05`
 - **refresh roadmap to release status (#1687)** — `2026-06-05`
 - **refresh implementation plan for current runtime** — `2026-06-05`
-- **refresh onboarding for current stack** — `2026-06-05`
-- **refresh roadmap to release status** — `2026-06-05`
 
 ---
 *Full changelog auto-generated from git history*
