@@ -2,6 +2,10 @@
 
 *Last 25 changes*
 
+- **persist and snapshot player skill progression (#1704)** — `2026-06-05`
+- **import express for json middleware** — `2026-06-05`
+- **correct route paths and add JSON parser** — `2026-06-05`
+- **await getPlayerSkillState and integrate bridge into quest event handler** — `2026-06-05`
 - **harden quest data permissions (#1703)** — `2026-06-05`
 - **harden quest data permissions** — `2026-06-05`
 - **add AI skills for quest persistence ops and VPS automation (#1702)** — `2026-06-05`
@@ -13,10 +17,6 @@
 - **Merge branch 'main' into feat/quest-add-db-backed-persistence** — `2026-06-05`
 - **bind quest playerId to server identity (#1698)** — `2026-06-05`
 - **Merge branch 'main' into feat/quest-bind-player-id-to-server-identity** — `2026-06-05`
-- **verify persistent quest state volume mount (#1697)** — `2026-06-05`
-- **filter cozy text props (#1696)** — `2026-06-05`
-- **invoke glyph filter after Cozy extractor** — `2026-06-05`
-- **enable Sharp pixel skill for Stitch asset imports** — `2026-06-05`
 
 ---
 *Full changelog auto-generated from git history*
