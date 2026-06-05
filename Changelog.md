@@ -1,7 +1,8 @@
 ## Recent Changes
 
-*Last 25 changes*
+*Last 24 changes*
 
+- **add deterministic gathering nodes for skills (#1705)** — `2026-06-05`
 - **persist and snapshot player skill progression (#1704)** — `2026-06-05`
 - **import express for json middleware** — `2026-06-05`
 - **correct route paths and add JSON parser** — `2026-06-05`
@@ -16,7 +17,6 @@
 - **add quest state backup policy** — `2026-06-05`
 - **Merge branch 'main' into feat/quest-add-db-backed-persistence** — `2026-06-05`
 - **bind quest playerId to server identity (#1698)** — `2026-06-05`
-- **Merge branch 'main' into feat/quest-bind-player-id-to-server-identity** — `2026-06-05`
 
 ---
 *Full changelog auto-generated from git history*
