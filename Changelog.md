@@ -1,8 +1,11 @@
 ## Recent Changes
 
-*Last 23 changes*
+*Last 24 changes*
 
+- **add quest state backup policy (#1700)** — `2026-06-05`
+- **Merge branch 'main' into chore/quest-add-backup-policy** — `2026-06-05`
 - **add db-backed quest persistence adapter (#1699)** — `2026-06-05`
+- **add quest state backup policy** — `2026-06-05`
 - **Merge branch 'main' into feat/quest-add-db-backed-persistence** — `2026-06-05`
 - **bind quest playerId to server identity (#1698)** — `2026-06-05`
 - **Merge branch 'main' into feat/quest-bind-player-id-to-server-identity** — `2026-06-05`
@@ -14,9 +17,6 @@
 - **filter cozy keyboard glyph props** — `2026-06-05`
 - **persist player quest state (#1695)** — `2026-06-05`
 - **persist player quest state** — `2026-06-05`
-- **hook NPC dialogue and combat events into quest progression (#1694)** — `2026-06-05`
-- **fix TypeScript narrowing issue in QuestGameplayEventBridge** — `2026-06-05`
-- **connect server quest progression to live gameplay snapshot (#1693)** — `2026-06-05`
 
 ---
 *Full changelog auto-generated from git history*
