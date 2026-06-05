@@ -1,7 +1,9 @@
 ## Recent Changes
 
-*Last 24 changes*
+*Last 25 changes*
 
+- **harden quest data permissions (#1703)** — `2026-06-05`
+- **harden quest data permissions** — `2026-06-05`
 - **add AI skills for quest persistence ops and VPS automation (#1702)** — `2026-06-05`
 - **activate production quest persistence verification (#1701)** — `2026-06-05`
 - **add quest state backup policy (#1700)** — `2026-06-05`
@@ -15,8 +17,6 @@
 - **filter cozy text props (#1696)** — `2026-06-05`
 - **invoke glyph filter after Cozy extractor** — `2026-06-05`
 - **enable Sharp pixel skill for Stitch asset imports** — `2026-06-05`
-- **classify stitch asset warnings** — `2026-06-05`
-- **filter cozy keyboard glyph props** — `2026-06-05`
 
 ---
 *Full changelog auto-generated from git history*
