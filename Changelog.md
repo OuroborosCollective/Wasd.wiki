@@ -1,7 +1,11 @@
 ## Recent Changes
 
-*Last 26 changes*
+*Last 27 changes*
 
+- **expose live heartbeat snapshot to 2D client (#1690)** — `2026-06-05`
+- **verify ARE heartbeat and client boot integration** — `2026-06-05`
+- **connect AREHeartbeatPanel to live server heartbeat** — `2026-06-05`
+- **serve live ARE heartbeat snapshot** — `2026-06-05`
 - **add global module registry and ARE heartbeat panel (#1689)** — `2026-06-05`
 - **remove unused legacy render path files (#1688)** — `2026-06-05`
 - **Merge branch 'main' into cleanup/client-2d-live-path-only** — `2026-06-05`
@@ -13,10 +17,6 @@
 - **refresh implementation plan for current runtime** — `2026-06-05`
 - **refresh onboarding for current stack** — `2026-06-05`
 - **refresh roadmap to release status** — `2026-06-05`
-- **use lightweight engine runtime build in docker** — `2026-06-05`
-- **Use ${INCLUDE_DIR} instead of hardcoded /etc/nginx/conf.d (#1685)** — `2026-06-05`
-- **Add 2d-assets symlink and icons to Dockerfile.vps (#1684)** — `2026-06-05`
-- **Fix/vps engine runtime build (#1683)** — `2026-06-05`
 
 ---
 *Full changelog auto-generated from git history*
