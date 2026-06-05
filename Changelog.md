@@ -1,22 +1,22 @@
 ## Recent Changes
 
-*Last 25 changes*
+*Last 23 changes*
 
+- **add db-backed quest persistence adapter (#1699)** — `2026-06-05`
+- **Merge branch 'main' into feat/quest-add-db-backed-persistence** — `2026-06-05`
+- **bind quest playerId to server identity (#1698)** — `2026-06-05`
+- **Merge branch 'main' into feat/quest-bind-player-id-to-server-identity** — `2026-06-05`
+- **verify persistent quest state volume mount (#1697)** — `2026-06-05`
+- **filter cozy text props (#1696)** — `2026-06-05`
+- **invoke glyph filter after Cozy extractor** — `2026-06-05`
+- **enable Sharp pixel skill for Stitch asset imports** — `2026-06-05`
+- **classify stitch asset warnings** — `2026-06-05`
+- **filter cozy keyboard glyph props** — `2026-06-05`
 - **persist player quest state (#1695)** — `2026-06-05`
 - **persist player quest state** — `2026-06-05`
 - **hook NPC dialogue and combat events into quest progression (#1694)** — `2026-06-05`
 - **fix TypeScript narrowing issue in QuestGameplayEventBridge** — `2026-06-05`
 - **connect server quest progression to live gameplay snapshot (#1693)** — `2026-06-05`
-- **resolve review issues from code review** — `2026-06-05`
-- **resolve pre-existing TypeScript errors in selfHeal modules** — `2026-06-05`
-- **change const to let for quest reassignment** — `2026-06-05`
-- **replace quest guild faction previews with live snapshot data (#1692)** — `2026-06-05`
-- **add dry-run workshop with risk and rollback plan (#1691)** — `2026-06-05`
-- **use ESM import for Express Router** — `2026-06-05`
-- **expose live heartbeat snapshot to 2D client (#1690)** — `2026-06-05`
-- **verify ARE heartbeat and client boot integration** — `2026-06-05`
-- **connect AREHeartbeatPanel to live server heartbeat** — `2026-06-05`
-- **serve live ARE heartbeat snapshot** — `2026-06-05`
 
 ---
 *Full changelog auto-generated from git history*
