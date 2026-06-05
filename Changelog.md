@@ -2,6 +2,8 @@
 
 *Last 25 changes*
 
+- **hook NPC dialogue and combat events into quest progression (#1694)** — `2026-06-05`
+- **fix TypeScript narrowing issue in QuestGameplayEventBridge** — `2026-06-05`
 - **connect server quest progression to live gameplay snapshot (#1693)** — `2026-06-05`
 - **resolve review issues from code review** — `2026-06-05`
 - **resolve pre-existing TypeScript errors in selfHeal modules** — `2026-06-05`
@@ -15,8 +17,6 @@
 - **serve live ARE heartbeat snapshot** — `2026-06-05`
 - **add global module registry and ARE heartbeat panel (#1689)** — `2026-06-05`
 - **remove unused legacy render path files (#1688)** — `2026-06-05`
-- **Merge branch 'main' into cleanup/client-2d-live-path-only** — `2026-06-05`
-- **remove unused client 2d chat panel** — `2026-06-05`
 
 ---
 *Full changelog auto-generated from git history*
