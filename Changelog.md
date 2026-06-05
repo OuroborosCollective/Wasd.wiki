@@ -2,6 +2,8 @@
 
 *Last 24 changes*
 
+- **persist gathered resource items (#1706)** — `2026-06-05`
+- **persist gathered resource items** — `2026-06-05`
 - **add deterministic gathering nodes for skills (#1705)** — `2026-06-05`
 - **persist and snapshot player skill progression (#1704)** — `2026-06-05`
 - **import express for json middleware** — `2026-06-05`
@@ -15,8 +17,6 @@
 - **Merge branch 'main' into chore/quest-add-backup-policy** — `2026-06-05`
 - **add db-backed quest persistence adapter (#1699)** — `2026-06-05`
 - **add quest state backup policy** — `2026-06-05`
-- **Merge branch 'main' into feat/quest-add-db-backed-persistence** — `2026-06-05`
-- **bind quest playerId to server identity (#1698)** — `2026-06-05`
 
 ---
 *Full changelog auto-generated from git history*
