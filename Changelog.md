@@ -2,6 +2,7 @@
 
 *Last 20 changes*
 
+- **bind player vital external store snapshots (#1722)** — `2026-06-06`
 - **isolate post-login child render failures (#1721)** — `2026-06-06`
 - **connect CDP smoke to page target (#1720)** — `2026-06-06`
 - **connect CDP smoke to page target** — `2026-06-06`
@@ -16,7 +17,6 @@
 - **handle Docker unavailable in nginx validation step** — `2026-06-06`
 - **stop VPS deploy OOM by using prebuilt client-2d artifact** — `2026-06-06`
 - **repair real post-login world and hud boot path + deploy verification (#1715)** — `2026-06-06`
-- **verify real production post-login 2d client after VPS deploy** — `2026-06-06`
 
 ---
 *Full changelog auto-generated from git history*
