@@ -1,7 +1,9 @@
 ## Recent Changes
 
-*Last 20 changes*
+*Last 21 changes*
 
+- **grant classless start path starter resources (#1724)** — `2026-06-06`
+- **define classless start path starter resources** — `2026-06-06`
 - **add DnD provider and clarify classless start paths (#1723)** — `2026-06-06`
 - **bind player vital external store snapshots (#1722)** — `2026-06-06`
 - **isolate post-login child render failures (#1721)** — `2026-06-06`
@@ -15,8 +17,6 @@
 - **Merge branch 'main' into fix/post-login-blank-screen** — `2026-06-06`
 - **fix bundle verification to use reliable markers** — `2026-06-06`
 - **Merge remote-tracking branch 'origin/fix/post-login-blank-screen' into fix/post-login-blank-screen** — `2026-06-06`
-- **handle Docker unavailable in nginx validation step** — `2026-06-06`
-- **stop VPS deploy OOM by using prebuilt client-2d artifact** — `2026-06-06`
 
 ---
 *Full changelog auto-generated from git history*
