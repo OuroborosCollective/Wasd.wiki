@@ -2,6 +2,7 @@
 
 *Last 30 changes*
 
+- **remove Math.random reference from comment (#1736)** — `2026-06-06`
 - **fix ARE determinism gate violations (squashed)** — `2026-06-06`
 - **add autonomous NPC brain loop and memory observation bus (squashed)** — `2026-06-06`
 - **deterministic NPC memory v2 upgrade (#1733)** — `2026-06-06`
@@ -16,7 +17,6 @@
 - **keep mobile movement controls reachable** — `2026-06-06`
 - **move quest preview and hide debug overlay on mobile** — `2026-06-06`
 - **send guest player identity on character create** — `2026-06-06`
-- **export default gameplay player id** — `2026-06-06`
 
 ---
 *Full changelog auto-generated from git history*
