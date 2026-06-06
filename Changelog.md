@@ -2,6 +2,9 @@
 
 *Last 27 changes*
 
+- **parse character JSON and preserve guest identity (#1729)** — `2026-06-06`
+- **preserve playtest guest identity fallback** — `2026-06-06`
+- **parse character create json body** — `2026-06-06`
 - **restore live character create and gameplay snapshot API (#1728)** — `2026-06-06`
 - **refresh gameplay snapshot after character create** — `2026-06-06`
 - **allow guest gameplay snapshot for live playtest** — `2026-06-06`
@@ -14,9 +17,6 @@
 - **show live quest preview in HUD** — `2026-06-06`
 - **render quest journal in gameplay windows layer** — `2026-06-06`
 - **add quest journal to gameplay dock registry** — `2026-06-06`
-- **add live quest preview panel** — `2026-06-06`
-- **preserve completed start path quest state (#1726)** — `2026-06-06`
-- **prefer persisted completed start path quest** — `2026-06-06`
 
 ---
 *Full changelog auto-generated from git history*
