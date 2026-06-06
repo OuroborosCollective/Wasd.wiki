@@ -2,6 +2,7 @@
 
 *Last 20 changes*
 
+- **add DnD provider and clarify classless start paths (#1723)** — `2026-06-06`
 - **bind player vital external store snapshots (#1722)** — `2026-06-06`
 - **isolate post-login child render failures (#1721)** — `2026-06-06`
 - **connect CDP smoke to page target (#1720)** — `2026-06-06`
@@ -16,7 +17,6 @@
 - **Merge remote-tracking branch 'origin/fix/post-login-blank-screen' into fix/post-login-blank-screen** — `2026-06-06`
 - **handle Docker unavailable in nginx validation step** — `2026-06-06`
 - **stop VPS deploy OOM by using prebuilt client-2d artifact** — `2026-06-06`
-- **repair real post-login world and hud boot path + deploy verification (#1715)** — `2026-06-06`
 
 ---
 *Full changelog auto-generated from git history*
