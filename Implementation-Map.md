@@ -7,7 +7,7 @@
 | Layer | Module Count |
 |-------|-------------|
 | Server | 1016 |
-| Client 2D | 207 |
+| Client 2D | 212 |
 | Shared | 41 |
 
 ## System Graph
@@ -95,4 +95,4 @@ graph TD
 
 ---
 
-**Generated:** 2026-06-06T09:38:02.861Z
+**Generated:** 2026-06-06T10:07:04.623Z

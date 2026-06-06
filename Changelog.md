@@ -1,7 +1,8 @@
 ## Recent Changes
 
-*Last 23 changes*
+*Last 22 changes*
 
+- **wire all gameplay panels into visible 2D UI (#1712)** — `2026-06-06`
 - **add persistent character profile and paperdoll view (#1711)** — `2026-06-06`
 - **craft and equip basic gathering tools (#1710)** — `2026-06-06`
 - **add pixel art SVG icons for gathering tools** — `2026-06-06`
@@ -16,7 +17,6 @@
 - **import express for json middleware** — `2026-06-05`
 - **correct route paths and add JSON parser** — `2026-06-05`
 - **await getPlayerSkillState and integrate bridge into quest event handler** — `2026-06-05`
-- **harden quest data permissions (#1703)** — `2026-06-05`
 
 ---
 *Full changelog auto-generated from git history*
