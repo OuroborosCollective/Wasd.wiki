@@ -105,8 +105,8 @@ Browser Client (3D/2D)
 
 | Layer | Modules |
 |-------|--------|
-| Server | 1005 |
-| Client 2D | 205 |
+| Server | 1016 |
+| Client 2D | 207 |
 | Shared | 41 |
 
 ### Server Architecture
@@ -126,8 +126,8 @@ Browser Client (3D/2D)
 | Are Shadow Log Route | 1 |
 | Are Validation Route | 1 |
 
-*... and 995 more*
+*... and 1006 more*
 
 ---
 
-**Generated**: 2026-06-06T08:55:28.448Z
+**Generated**: 2026-06-06T09:38:02.786Z
