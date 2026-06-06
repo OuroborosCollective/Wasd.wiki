@@ -1,7 +1,10 @@
 ## Recent Changes
 
-*Last 22 changes*
+*Last 24 changes*
 
+- **preserve completed start path quest state (#1726)** — `2026-06-06`
+- **prefer persisted completed start path quest** — `2026-06-06`
+- **persist derived completed start path quests** — `2026-06-06`
 - **expose verifiable start path questline (#1725)** — `2026-06-06`
 - **include start path quest in gameplay snapshot** — `2026-06-06`
 - **expose classless start path quest snapshots** — `2026-06-06`
@@ -14,9 +17,6 @@
 - **connect CDP smoke to page target** — `2026-06-06`
 - **replace Playwright install with dependency-free CDP smoke (#1719)** — `2026-06-06`
 - **make CDP smoke script ESM-safe** — `2026-06-06`
-- **add dependency-free production post-login smoke** — `2026-06-06`
-- **install Playwright explicitly for production smoke** — `2026-06-06`
-- **repair post-login blank screen + stop VPS deploy OOM (#1717)** — `2026-06-06`
 
 ---
 *Full changelog auto-generated from git history*
