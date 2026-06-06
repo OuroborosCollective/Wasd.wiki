@@ -6,7 +6,7 @@
 
 | Layer | Module Count |
 |-------|-------------|
-| Server | 1019 |
+| Server | 1029 |
 | Client 2D | 213 |
 | Shared | 41 |
 
@@ -91,8 +91,8 @@ graph TD
 | Auth Route | `/server/src/api/authRoute.ts` |
 | Character Route | `/server/src/api/characterRoute.ts` |
 
-*... and 1004 more modules*
+*... and 1014 more modules*
 
 ---
 
-**Generated:** 2026-06-06T19:56:46.657Z
+**Generated:** 2026-06-06T20:24:31.395Z

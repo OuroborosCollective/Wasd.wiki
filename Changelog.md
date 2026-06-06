@@ -2,6 +2,7 @@
 
 *Last 30 changes*
 
+- **add autonomous NPC brain loop and memory observation bus (squashed)** — `2026-06-06`
 - **deterministic NPC memory v2 upgrade (#1733)** — `2026-06-06`
 - **remove duplicate type re-export in HeuristicGoalPruner** — `2026-06-06`
 - **resolve TypeScript compilation errors** — `2026-06-06`
@@ -16,7 +17,6 @@
 - **send guest player identity on character create** — `2026-06-06`
 - **export default gameplay player id** — `2026-06-06`
 - **parse character JSON and preserve guest identity (#1729)** — `2026-06-06`
-- **preserve playtest guest identity fallback** — `2026-06-06`
 
 ---
 *Full changelog auto-generated from git history*
