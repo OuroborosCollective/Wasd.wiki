@@ -2,6 +2,8 @@
 
 *Last 23 changes*
 
+- **craft and equip basic gathering tools (#1710)** — `2026-06-06`
+- **add pixel art SVG icons for gathering tools** — `2026-06-06`
 - **prevent production blank screen on 2d boot (#1709)** — `2026-06-06`
 - **add deterministic recipe system consuming gathered resources (#1708)** — `2026-06-06`
 - **Adjust SSH connection and SCP sleep durations (#1707)** — `2026-06-05`
@@ -15,8 +17,6 @@
 - **await getPlayerSkillState and integrate bridge into quest event handler** — `2026-06-05`
 - **harden quest data permissions (#1703)** — `2026-06-05`
 - **harden quest data permissions** — `2026-06-05`
-- **add AI skills for quest persistence ops and VPS automation (#1702)** — `2026-06-05`
-- **activate production quest persistence verification (#1701)** — `2026-06-05`
 
 ---
 *Full changelog auto-generated from git history*
