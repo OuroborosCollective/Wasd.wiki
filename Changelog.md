@@ -1,7 +1,11 @@
 ## Recent Changes
 
-*Last 29 changes*
+*Last 30 changes*
 
+- **stop equipment useRef crash and hide legacy overlays (#1731)** — `2026-06-06`
+- **replace raw post-login error with sync panel** — `2026-06-06`
+- **hide legacy mobile overlays** — `2026-06-06`
+- **import useRef in equipment panel** — `2026-06-06`
 - **clean mobile HUD and send guest player id (#1730)** — `2026-06-06`
 - **keep mobile movement controls reachable** — `2026-06-06`
 - **move quest preview and hide debug overlay on mobile** — `2026-06-06`
@@ -13,10 +17,6 @@
 - **restore live character create and gameplay snapshot API (#1728)** — `2026-06-06`
 - **refresh gameplay snapshot after character create** — `2026-06-06`
 - **allow guest gameplay snapshot for live playtest** — `2026-06-06`
-- **expose character routes at mounted api path** — `2026-06-06`
-- **add quest preview and journal entrypoints (#1727)** — `2026-06-06`
-- **remove unused quest hud css file** — `2026-06-06`
-- **style quest preview and journal states** — `2026-06-06`
 
 ---
 *Full changelog auto-generated from git history*
