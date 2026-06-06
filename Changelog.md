@@ -1,8 +1,10 @@
 ## Recent Changes
 
-*Last 21 changes*
+*Last 20 changes*
 
-- **repair real post-login world and hud boot path (#1714)** — `2026-06-06`
+- **repair real post-login world and hud boot path + deploy verification (#1715)** — `2026-06-06`
+- **Merge branch 'main' into fix/post-login-blank-screen** — `2026-06-06`
+- **verify real production post-login 2d client after VPS deploy** — `2026-06-06`
 - **wire all gameplay panels into visible 2D UI (#1713)** — `2026-06-06`
 - **Merge branch 'main' into fix/client-2d-wire-gameplay-panels** — `2026-06-06`
 - **replace require() with ESM import in equipmentRoute** — `2026-06-06`
@@ -15,8 +17,6 @@
 - **Adjust SSH connection and SCP sleep durations** — `2026-06-05`
 - **persist gathered resource items (#1706)** — `2026-06-05`
 - **persist gathered resource items** — `2026-06-05`
-- **add deterministic gathering nodes for skills (#1705)** — `2026-06-05`
-- **persist and snapshot player skill progression (#1704)** — `2026-06-05`
 
 ---
 *Full changelog auto-generated from git history*
