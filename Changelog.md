@@ -1,7 +1,12 @@
 ## Recent Changes
 
-*Last 27 changes*
+*Last 29 changes*
 
+- **clean mobile HUD and send guest player id (#1730)** — `2026-06-06`
+- **keep mobile movement controls reachable** — `2026-06-06`
+- **move quest preview and hide debug overlay on mobile** — `2026-06-06`
+- **send guest player identity on character create** — `2026-06-06`
+- **export default gameplay player id** — `2026-06-06`
 - **parse character JSON and preserve guest identity (#1729)** — `2026-06-06`
 - **preserve playtest guest identity fallback** — `2026-06-06`
 - **parse character create json body** — `2026-06-06`
@@ -12,11 +17,6 @@
 - **add quest preview and journal entrypoints (#1727)** — `2026-06-06`
 - **remove unused quest hud css file** — `2026-06-06`
 - **style quest preview and journal states** — `2026-06-06`
-- **style quest preview and journal** — `2026-06-06`
-- **improve quest journal objective display** — `2026-06-06`
-- **show live quest preview in HUD** — `2026-06-06`
-- **render quest journal in gameplay windows layer** — `2026-06-06`
-- **add quest journal to gameplay dock registry** — `2026-06-06`
 
 ---
 *Full changelog auto-generated from git history*
