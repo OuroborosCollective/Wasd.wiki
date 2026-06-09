@@ -4,41 +4,40 @@
 
 ## Recent Changes
 
-*Latest 30 project changes from 30 eligible commits.*
+*Latest 29 project changes from 30 eligible commits.*
 
-- **ensure changelog emits valid page title (#1738)** — 2026-06-06 · `02701ce`
-- **ensure changelog emits valid page title** — 2026-06-06 · `39c2bec`
-- **remove duplicate closing brace in OuroborosEngine (#1737)** — 2026-06-06 · `d6275d4`
-- **remove Math.random reference from comment (#1736)** — 2026-06-06 · `47447eb`
-- **fix ARE determinism gate violations (squashed)** — 2026-06-06 · `49c715a`
-- **add autonomous NPC brain loop and memory observation bus (squashed)** — 2026-06-06 · `6459c15`
-- **deterministic NPC memory v2 upgrade (#1733)** — 2026-06-06 · `19b66bc`
-- **remove duplicate type re-export in HeuristicGoalPruner** — 2026-06-06 · `be057c3`
-- **resolve TypeScript compilation errors** — 2026-06-06 · `779a65a`
-- **deterministic NPC memory v2 upgrade** — 2026-06-06 · `1c5afc7`
-- **stop equipment useRef crash and hide legacy overlays (#1731)** — 2026-06-06 · `8cd8372`
-- **replace raw post-login error with sync panel** — 2026-06-06 · `2d4ebc1`
-- **hide legacy mobile overlays** — 2026-06-06 · `fb4f876`
-- **import useRef in equipment panel** — 2026-06-06 · `a20ba62`
-- **clean mobile HUD and send guest player id (#1730)** — 2026-06-06 · `f2d842f`
-- **keep mobile movement controls reachable** — 2026-06-06 · `e29c9ff`
-- **move quest preview and hide debug overlay on mobile** — 2026-06-06 · `fe54db3`
-- **send guest player identity on character create** — 2026-06-06 · `a7d7161`
-- **export default gameplay player id** — 2026-06-06 · `e800094`
-- **parse character JSON and preserve guest identity (#1729)** — 2026-06-06 · `90c49b1`
-- **preserve playtest guest identity fallback** — 2026-06-06 · `f0f9535`
-- **parse character create json body** — 2026-06-06 · `5dfabf0`
-- **restore live character create and gameplay snapshot API (#1728)** — 2026-06-06 · `285ec44`
-- **refresh gameplay snapshot after character create** — 2026-06-06 · `020f1c3`
-- **allow guest gameplay snapshot for live playtest** — 2026-06-06 · `fce980e`
-- **expose character routes at mounted api path** — 2026-06-06 · `d8b128d`
-- **add quest preview and journal entrypoints (#1727)** — 2026-06-06 · `44fe5c9`
-- **remove unused quest hud css file** — 2026-06-06 · `69f960a`
-- **style quest preview and journal states** — 2026-06-06 · `6d3d007`
-- **style quest preview and journal** — 2026-06-06 · `c9d0611`
+- **refresh README and restore wiki autobuild sync (#1850)** — 2026-06-10 · `108ab20`
+- **Merge branch 'main' into docs/readme-wiki-sync-refresh-2026-06** — 2026-06-10 · `997a572`
+- **sync generated wiki build output** — 2026-06-10 · `3341039`
+- **build wiki before syncing** — 2026-06-10 · `816aa0f`
+- **refresh README for current 2D-first runtime** — 2026-06-10 · `5bf2493`
+- **add conversation-derived project rules (#1849)** — 2026-06-10 · `0bea107`
+- **improve Stitch 2.5D atlas intake pipeline (#1848)** — 2026-06-10 · `e22f1c2`
+- **address 3 merge blockers in Stitch intake pipeline** — 2026-06-09 · `60a6c91`
+- **improve Stitch 2.5D atlas intake pipeline** — 2026-06-09 · `dda4449`
+- **address 4 bugs in Stitch 2.5D atlas intake pipeline (#1847)** — 2026-06-10 · `bd53a99`
+- **Merge branch 'main' into fix/stitch-atlas-intake-bugs** — 2026-06-10 · `caa26ad`
+- **add deterministic Stitch 2.5D atlas intake pipeline (#1846)** — 2026-06-10 · `0b5644f`
+- **address 4 bugs in Stitch 2.5D atlas intake pipeline** — 2026-06-09 · `fc44710`
+- **skip pixi validation for stitch asset changes** — 2026-06-09 · `524ec4d`
+- **add deterministic Stitch 2.5D atlas intake pipeline** — 2026-06-09 · `c8f9886`
+- **Update portal-smoke.yml (#1845)** — 2026-06-09 · `1dcf3eb`
+- **Update portal-smoke.yml** — 2026-06-09 · `da2e659`
+- **Delete .github/workflows/replit-sdk-smoke.yml (#1844)** — 2026-06-09 · `92538e3`
+- **Delete .github/workflows/replit-sdk-smoke.yml** — 2026-06-09 · `8fa287a`
+- **persist memory and add rumor network (#1843)** — 2026-06-09 · `a2a229a`
+- **remove non-existent worldTick import from NpcMemoryRoute** — 2026-06-09 · `0d8b104`
+- **persist memory and add rumor network** — 2026-06-09 · `318f302`
+- **use public API instead of private property access (#1842)** — 2026-06-09 · `bcf7bc2`
+- **use public API instead of private property access** — 2026-06-09 · `940dbef`
+- **add NPC resource economy quest loop (#1841)** — 2026-06-09 · `f78d3e3`
+- **add NPC resource economy quest loop** — 2026-06-09 · `e796b61`
+- **add NPC resource economy quest loop (#1840)** — 2026-06-09 · `b09180a`
+- **add live resource economy loop (#1839)** — 2026-06-09 · `af5e953`
+- **add live resource economy loop** — 2026-06-09 · `fd4a5a9`
 
 ---
 
-**Generated:** 2026-06-06T20:51:57.039Z
+**Generated:** 2026-06-09T23:37:34.337Z
 **Commits analyzed:** 30
-**Project commits listed:** 30
+**Project commits listed:** 29

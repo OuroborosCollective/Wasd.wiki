@@ -6,35 +6,35 @@
 
 | Layer | Module Count |
 |-------|-------------|
-| Server | 1029 |
-| Client 2D | 213 |
-| Shared | 41 |
+| Server | 1144 |
+| Client 2D | 231 |
+| Shared | 42 |
 
 ## System Graph
 
 ```mermaid
 graph TD
     subgraph "Server (@wasd/server)"
+        S_AICommandMapper["A I Command Mapper"]
+        S_AIDecisionRules["A I Decision Rules"]
+        S_AIHealBridge["A I Heal Bridge"]
+        S_AILocalLearningStore["A I Local Learning Store"]
+        S_AIReasoningCore["A I Reasoning Core"]
+        S_AISafetyFilter["A I Safety Filter"]
+        S_AIService["A I Service"]
+        S_AIServicetypes["A I Service.types"]
+        S_AIServiceSkillTool["A I Service Skill Tool"]
+        S_AutonomousBugfixAgent["Autonomous Bugfix Agent"]
+        S_MiniMaxtypes["Mini Max.types"]
+        S_MiniMaxClient["Mini Max Client"]
+        S_Index["Index"]
         S_AIService["A I Service"]
         S_OracleEndpoint["Oracle Endpoint"]
         S_EditorRoutes["Editor Routes"]
         S_AdminContentRoute["Admin Content Route"]
         S_AdminRoute["Admin Route"]
         S_AgoraRoute["Agora Route"]
-        S_AreOracleRoute["Are Oracle Route"]
-        S_AreReplayRoute["Are Replay Route"]
-        S_AreShadowLogRoute["Are Shadow Log Route"]
-        S_AreValidationRoute["Are Validation Route"]
-        S_AssetBrainRoute["Asset Brain Route"]
-        S_AssetPipelineRoute["Asset Pipeline Route"]
-        S_AuctionRoute["Auction Route"]
-        S_AuthRoute["Auth Route"]
-        S_CharacterRoute["Character Route"]
-        S_ChatRoute["Chat Route"]
-        S_Client2dAssetUploadRoute["Client2d Asset Upload Route"]
-        S_CollectiveIngressRoute["Collective Ingress Route"]
-        S_EditorRoutes["Editor Routes"]
-        S_FinanceRoute["Finance Route"]
+        S_ApiRouteKit["Api Route Kit"]
     end
 
     subgraph "Client 2D (@wasd/client-2d)"
@@ -75,24 +75,24 @@ graph TD
 
 | Module | Path |
 |--------|------|
+| A I Command Mapper | `/server/src/ai/AICommandMapper.ts` |
+| A I Decision Rules | `/server/src/ai/AIDecisionRules.ts` |
+| A I Heal Bridge | `/server/src/ai/AIHealBridge.ts` |
+| A I Local Learning Store | `/server/src/ai/AILocalLearningStore.ts` |
+| A I Reasoning Core | `/server/src/ai/AIReasoningCore.ts` |
+| A I Safety Filter | `/server/src/ai/AISafetyFilter.ts` |
+| A I Service | `/server/src/ai/AIService.ts` |
+| A I Service.types | `/server/src/ai/AIService.types.ts` |
+| A I Service Skill Tool | `/server/src/ai/AIServiceSkillTool.ts` |
+| Autonomous Bugfix Agent | `/server/src/ai/AutonomousBugfixAgent.ts` |
+| Mini Max.types | `/server/src/ai/MiniMax.types.ts` |
+| Mini Max Client | `/server/src/ai/MiniMaxClient.ts` |
+| Index | `/server/src/ai/index.ts` |
 | A I Service | `/server/src/ai/services/AIService.ts` |
 | Oracle Endpoint | `/server/src/api/OracleEndpoint.ts` |
-| Editor Routes | `/server/src/api/admin/editorRoutes.ts` |
-| Admin Content Route | `/server/src/api/adminContentRoute.ts` |
-| Admin Route | `/server/src/api/adminRoute.ts` |
-| Agora Route | `/server/src/api/agoraRoute.ts` |
-| Are Oracle Route | `/server/src/api/areOracleRoute.ts` |
-| Are Replay Route | `/server/src/api/areReplayRoute.ts` |
-| Are Shadow Log Route | `/server/src/api/areShadowLogRoute.ts` |
-| Are Validation Route | `/server/src/api/areValidationRoute.ts` |
-| Asset Brain Route | `/server/src/api/assetBrainRoute.ts` |
-| Asset Pipeline Route | `/server/src/api/assetPipelineRoute.ts` |
-| Auction Route | `/server/src/api/auctionRoute.ts` |
-| Auth Route | `/server/src/api/authRoute.ts` |
-| Character Route | `/server/src/api/characterRoute.ts` |
 
-*... and 1014 more modules*
+*... and 1129 more modules*
 
 ---
 
-**Generated:** 2026-06-06T20:51:57.114Z
+**Generated:** 2026-06-09T23:37:34.417Z

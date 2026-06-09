@@ -7,26 +7,26 @@
 ```mermaid
 graph TD
     subgraph "Server (@wasd/server)"
+        S_AICommandMapper["A I Command Mapper"]
+        S_AIDecisionRules["A I Decision Rules"]
+        S_AIHealBridge["A I Heal Bridge"]
+        S_AILocalLearningStore["A I Local Learning Store"]
+        S_AIReasoningCore["A I Reasoning Core"]
+        S_AISafetyFilter["A I Safety Filter"]
+        S_AIService["A I Service"]
+        S_AIServicetypes["A I Service.types"]
+        S_AIServiceSkillTool["A I Service Skill Tool"]
+        S_AutonomousBugfixAgent["Autonomous Bugfix Agent"]
+        S_MiniMaxtypes["Mini Max.types"]
+        S_MiniMaxClient["Mini Max Client"]
+        S_Index["Index"]
         S_AIService["A I Service"]
         S_OracleEndpoint["Oracle Endpoint"]
         S_EditorRoutes["Editor Routes"]
         S_AdminContentRoute["Admin Content Route"]
         S_AdminRoute["Admin Route"]
         S_AgoraRoute["Agora Route"]
-        S_AreOracleRoute["Are Oracle Route"]
-        S_AreReplayRoute["Are Replay Route"]
-        S_AreShadowLogRoute["Are Shadow Log Route"]
-        S_AreValidationRoute["Are Validation Route"]
-        S_AssetBrainRoute["Asset Brain Route"]
-        S_AssetPipelineRoute["Asset Pipeline Route"]
-        S_AuctionRoute["Auction Route"]
-        S_AuthRoute["Auth Route"]
-        S_CharacterRoute["Character Route"]
-        S_ChatRoute["Chat Route"]
-        S_Client2dAssetUploadRoute["Client2d Asset Upload Route"]
-        S_CollectiveIngressRoute["Collective Ingress Route"]
-        S_EditorRoutes["Editor Routes"]
-        S_FinanceRoute["Finance Route"]
+        S_ApiRouteKit["Api Route Kit"]
     end
 
     subgraph "Client 2D (@wasd/client-2d)"
@@ -105,9 +105,9 @@ Browser Client (3D/2D)
 
 | Layer | Modules |
 |-------|--------|
-| Server | 1029 |
-| Client 2D | 213 |
-| Shared | 41 |
+| Server | 1144 |
+| Client 2D | 231 |
+| Shared | 42 |
 
 ### Server Architecture
 
@@ -115,19 +115,19 @@ Browser Client (3D/2D)
 
 | Module | Exports |
 |--------|---------|
+| A I Command Mapper | 2 |
+| A I Decision Rules | 1 |
+| A I Heal Bridge | 1 |
+| A I Local Learning Store | 4 |
+| A I Reasoning Core | 1 |
+| A I Safety Filter | 1 |
 | A I Service | 1 |
-| Oracle Endpoint | 0 |
-| Editor Routes | 1 |
-| Admin Content Route | 1 |
-| Admin Route | 1 |
-| Agora Route | 1 |
-| Are Oracle Route | 1 |
-| Are Replay Route | 1 |
-| Are Shadow Log Route | 1 |
-| Are Validation Route | 1 |
+| A I Service.types | 9 |
+| A I Service Skill Tool | 5 |
+| Autonomous Bugfix Agent | 3 |
 
-*... and 1019 more*
+*... and 1134 more*
 
 ---
 
-**Generated**: 2026-06-06T20:51:57.031Z
+**Generated**: 2026-06-09T23:37:34.329Z
