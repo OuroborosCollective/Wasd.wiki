@@ -6,6 +6,23 @@
 
 *Latest 25 project changes from 30 eligible commits.*
 
+- **trigger CI re-run** — 2026-06-10 · `ca15324`
+- **resolve TypeScript compilation errors for PR #1852** — 2026-06-10 · `34b420b`
+- **update workflows to use Core Reality Alignment audit** — 2026-06-10 · `74c8573`
+- **add Phase 10 WorldTick Thin Shell** — 2026-06-10 · `acf891e`
+- **add Phase 9 Write-Behind Persistence Queue** — 2026-06-10 · `60c30cd`
+- **add Phase 8 Snapshot Composer & Layer Validation** — 2026-06-10 · `9bf0905`
+- **add World Brain & 13-Layer Emergent Logic (Phase 8-10)** — 2026-06-10 · `cb35a14`
+- **refine non-deterministic API audit exemptions** — 2026-06-10 · `1381d05`
+- **implement ChunkSystem stub methods** — 2026-06-10 · `8d57fb3`
+- **correct Kappa cell math for chunks** — 2026-06-10 · `d92d899`
+- **resolve ObserverEngine chunk radius conflict** — 2026-06-10 · `af738ad`
+- **add EconomyTickSystem, QuestTickSystem, GuildTickSystem** — 2026-06-10 · `2cd7614`
+- **add CombatTickSystem and NPCTickSystem** — 2026-06-10 · `a472097`
+- **add WorldTickRegistryAdapter and integration guide** — 2026-06-10 · `d38ae42`
+- **add WarfrontTickSystem, ManifestTickSystem, and are/index.ts** — 2026-06-10 · `e7c2428`
+- **add SpatialBroadcastTickSystem (Phase 2/3)** — 2026-06-10 · `3db068f`
+- **add TickSystem interface and registry (Phase 2)** — 2026-06-10 · `e031ed9`
 - **add ARE core contracts and spatial alignment audit baseline (#1851)** — 2026-06-10 · `6bfdc31`
 - **remove accidental noop file** — 2026-06-10 · `67ab4e0`
 - **oops** — 2026-06-10 · `98c899a`
@@ -14,26 +31,9 @@
 - **test** — 2026-06-10 · `c95f926`
 - **resolve PR blockers for Core Reality Alignment** — 2026-06-10 · `f5d68f9`
 - **Add UnifiedChunkContract unit tests** — 2026-06-10 · `98d8328`
-- **Add UnifiedChunkContract tests** — 2026-06-10 · `46dead8`
-- **Add spatial module index.ts for clean public API** — 2026-06-10 · `107e4c8`
-- **Align spatial modules with UnifiedChunkContract** — 2026-06-10 · `a3dc964`
-- **Core Reality Alignment Phase 0 & 1 - Audit Gate and Kappa Core Types** — 2026-06-10 · `5c994aa`
-- **refresh README and restore wiki autobuild sync (#1850)** — 2026-06-10 · `108ab20`
-- **Merge branch 'main' into docs/readme-wiki-sync-refresh-2026-06** — 2026-06-10 · `997a572`
-- **sync generated wiki build output** — 2026-06-10 · `3341039`
-- **build wiki before syncing** — 2026-06-10 · `816aa0f`
-- **refresh README for current 2D-first runtime** — 2026-06-10 · `5bf2493`
-- **add conversation-derived project rules (#1849)** — 2026-06-10 · `0bea107`
-- **improve Stitch 2.5D atlas intake pipeline (#1848)** — 2026-06-10 · `e22f1c2`
-- **address 3 merge blockers in Stitch intake pipeline** — 2026-06-09 · `60a6c91`
-- **improve Stitch 2.5D atlas intake pipeline** — 2026-06-09 · `dda4449`
-- **address 4 bugs in Stitch 2.5D atlas intake pipeline (#1847)** — 2026-06-10 · `bd53a99`
-- **Merge branch 'main' into fix/stitch-atlas-intake-bugs** — 2026-06-10 · `caa26ad`
-- **add deterministic Stitch 2.5D atlas intake pipeline (#1846)** — 2026-06-10 · `0b5644f`
-- **address 4 bugs in Stitch 2.5D atlas intake pipeline** — 2026-06-09 · `fc44710`
 
 ---
 
-**Generated:** 2026-06-10T01:30:57.365Z
+**Generated:** 2026-06-10T05:26:27.824Z
 **Commits analyzed:** 30
 **Project commits listed:** 25
