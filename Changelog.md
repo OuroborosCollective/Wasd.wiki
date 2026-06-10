@@ -4,8 +4,15 @@
 
 ## Recent Changes
 
-*Latest 25 project changes from 30 eligible commits.*
+*Latest 28 project changes from 30 eligible commits.*
 
+- **Establish ARE Module Standard with AutoModuleKatalysator (#1855)** — 2026-06-10 · `b9a6549`
+- **TypeScript syntax errors in AutoModuleKatalysator and SnapshotComposer** — 2026-06-10 · `5e20224`
+- **Merge branch 'main' into are-module-standard** — 2026-06-10 · `c1e2412`
+- **Add AutoModuleKatalysator for automatic module registration** — 2026-06-10 · `1588923`
+- **Add module analysis scanner tests** — 2026-06-10 · `20bb8f9`
+- **Establish ARE Module Standard** — 2026-06-10 · `7dbff3d`
+- **add WorldBrainTickSystem and WorldTickScheduler (#1854)** — 2026-06-10 · `f0a1792`
 - **trigger CI re-run** — 2026-06-10 · `ca15324`
 - **resolve TypeScript compilation errors for PR #1852** — 2026-06-10 · `34b420b`
 - **update workflows to use Core Reality Alignment audit** — 2026-06-10 · `74c8573`
@@ -27,13 +34,9 @@
 - **remove accidental noop file** — 2026-06-10 · `67ab4e0`
 - **oops** — 2026-06-10 · `98c899a`
 - **noop** — 2026-06-10 · `567b56b`
-- **remove accidental pr-open test file** — 2026-06-10 · `00fdd5a`
-- **test** — 2026-06-10 · `c95f926`
-- **resolve PR blockers for Core Reality Alignment** — 2026-06-10 · `f5d68f9`
-- **Add UnifiedChunkContract unit tests** — 2026-06-10 · `98d8328`
 
 ---
 
-**Generated:** 2026-06-10T05:26:27.824Z
+**Generated:** 2026-06-10T08:15:59.408Z
 **Commits analyzed:** 30
-**Project commits listed:** 25
+**Project commits listed:** 28
