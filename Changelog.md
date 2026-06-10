@@ -4,8 +4,20 @@
 
 ## Recent Changes
 
-*Latest 29 project changes from 30 eligible commits.*
+*Latest 25 project changes from 30 eligible commits.*
 
+- **add ARE core contracts and spatial alignment audit baseline (#1851)** — 2026-06-10 · `6bfdc31`
+- **remove accidental noop file** — 2026-06-10 · `67ab4e0`
+- **oops** — 2026-06-10 · `98c899a`
+- **noop** — 2026-06-10 · `567b56b`
+- **remove accidental pr-open test file** — 2026-06-10 · `00fdd5a`
+- **test** — 2026-06-10 · `c95f926`
+- **resolve PR blockers for Core Reality Alignment** — 2026-06-10 · `f5d68f9`
+- **Add UnifiedChunkContract unit tests** — 2026-06-10 · `98d8328`
+- **Add UnifiedChunkContract tests** — 2026-06-10 · `46dead8`
+- **Add spatial module index.ts for clean public API** — 2026-06-10 · `107e4c8`
+- **Align spatial modules with UnifiedChunkContract** — 2026-06-10 · `a3dc964`
+- **Core Reality Alignment Phase 0 & 1 - Audit Gate and Kappa Core Types** — 2026-06-10 · `5c994aa`
 - **refresh README and restore wiki autobuild sync (#1850)** — 2026-06-10 · `108ab20`
 - **Merge branch 'main' into docs/readme-wiki-sync-refresh-2026-06** — 2026-06-10 · `997a572`
 - **sync generated wiki build output** — 2026-06-10 · `3341039`
@@ -19,25 +31,9 @@
 - **Merge branch 'main' into fix/stitch-atlas-intake-bugs** — 2026-06-10 · `caa26ad`
 - **add deterministic Stitch 2.5D atlas intake pipeline (#1846)** — 2026-06-10 · `0b5644f`
 - **address 4 bugs in Stitch 2.5D atlas intake pipeline** — 2026-06-09 · `fc44710`
-- **skip pixi validation for stitch asset changes** — 2026-06-09 · `524ec4d`
-- **add deterministic Stitch 2.5D atlas intake pipeline** — 2026-06-09 · `c8f9886`
-- **Update portal-smoke.yml (#1845)** — 2026-06-09 · `1dcf3eb`
-- **Update portal-smoke.yml** — 2026-06-09 · `da2e659`
-- **Delete .github/workflows/replit-sdk-smoke.yml (#1844)** — 2026-06-09 · `92538e3`
-- **Delete .github/workflows/replit-sdk-smoke.yml** — 2026-06-09 · `8fa287a`
-- **persist memory and add rumor network (#1843)** — 2026-06-09 · `a2a229a`
-- **remove non-existent worldTick import from NpcMemoryRoute** — 2026-06-09 · `0d8b104`
-- **persist memory and add rumor network** — 2026-06-09 · `318f302`
-- **use public API instead of private property access (#1842)** — 2026-06-09 · `bcf7bc2`
-- **use public API instead of private property access** — 2026-06-09 · `940dbef`
-- **add NPC resource economy quest loop (#1841)** — 2026-06-09 · `f78d3e3`
-- **add NPC resource economy quest loop** — 2026-06-09 · `e796b61`
-- **add NPC resource economy quest loop (#1840)** — 2026-06-09 · `b09180a`
-- **add live resource economy loop (#1839)** — 2026-06-09 · `af5e953`
-- **add live resource economy loop** — 2026-06-09 · `fd4a5a9`
 
 ---
 
-**Generated:** 2026-06-09T23:39:17.914Z
+**Generated:** 2026-06-10T01:30:57.365Z
 **Commits analyzed:** 30
-**Project commits listed:** 29
+**Project commits listed:** 25
