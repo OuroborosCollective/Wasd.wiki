@@ -106,7 +106,7 @@ Browser Client (3D/2D)
 | Layer | Modules |
 |-------|--------|
 | Server | 1202 |
-| Client 2D | 231 |
+| Client 2D | 233 |
 | Shared | 42 |
 
 ### Server Architecture
@@ -130,4 +130,4 @@ Browser Client (3D/2D)
 
 ---
 
-**Generated**: 2026-06-10T22:13:43.098Z
+**Generated**: 2026-06-10T22:32:08.435Z
