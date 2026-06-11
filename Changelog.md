@@ -6,6 +6,9 @@
 
 *Latest 29 project changes from 30 eligible commits.*
 
+- **resolve camp stock chunks from request context** — 2026-06-11 · `fd4fe03`
+- **make stateless hardcode audit severity-aware** — 2026-06-11 · `ef1906b`
+- **add stateless hardcode audit workflow** — 2026-06-11 · `17685f3`
 - **add stateless hardcode resolver seam** — 2026-06-11 · `35053a4`
 - **stabilize identity and starter quest idempotency** — 2026-06-11 · `cb1e6db`
 - **add ARE invariant HTTP shield** — 2026-06-11 · `3bf90b2`
@@ -32,12 +35,9 @@
 - **implement Autonomous Resonance Router (Observer Pattern)** — 2026-06-10 · `ca116d4`
 - **check hardcoded sprite design for Stitch asset integration (#1878)** — 2026-06-11 · `22c8032`
 - **update SAMPLE_ID constants to use new Areloria assets** — 2026-06-10 · `cf7d0af`
-- **add Stitch asset integration analysis** — 2026-06-10 · `5288f68`
-- **process Areloria manual drop 2026-06-10 into /2d runtime (#1877)** — 2026-06-10 · `4d48533`
-- **add JPG support and process all 5 candidate assets** — 2026-06-10 · `07879f2`
 
 ---
 
-**Generated:** 2026-06-11T13:38:34.696Z
+**Generated:** 2026-06-11T14:18:24.629Z
 **Commits analyzed:** 30
 **Project commits listed:** 29
