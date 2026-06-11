@@ -6,6 +6,11 @@
 
 *Latest 29 project changes from 30 eligible commits.*
 
+- **require stateless world seed at runtime** — 2026-06-11 · `40be37c`
+- **resolve poi seed through runtime resolver** — 2026-06-11 · `227d068`
+- **update world poi audit marker** — 2026-06-11 · `0259732`
+- **resolve panel player id via gameplay identity** — 2026-06-11 · `4eba15e`
+- **derive fallback player id deterministically** — 2026-06-11 · `3e77798`
 - **resolve camp stock chunks from request context** — 2026-06-11 · `fd4fe03`
 - **make stateless hardcode audit severity-aware** — 2026-06-11 · `ef1906b`
 - **add stateless hardcode audit workflow** — 2026-06-11 · `17685f3`
@@ -30,14 +35,9 @@
 - **Merge branch 'main' into docs/zip-architecture-analysis-2026-06-10** — 2026-06-11 · `468db96`
 - **export CoreRealityResolver from ARE index (#1872)** — 2026-06-11 · `4647cc1`
 - **Merge branch 'main' into feat/core-reality-resolver-are-core** — 2026-06-11 · `6454ab1`
-- **add ResonanceWorldBinder and ResonanceCombatFX** — 2026-06-10 · `ef5e561`
-- **implement Autonomous Resonance Router (Observer Pattern) (#1879)** — 2026-06-11 · `0a50c1c`
-- **implement Autonomous Resonance Router (Observer Pattern)** — 2026-06-10 · `ca116d4`
-- **check hardcoded sprite design for Stitch asset integration (#1878)** — 2026-06-11 · `22c8032`
-- **update SAMPLE_ID constants to use new Areloria assets** — 2026-06-10 · `cf7d0af`
 
 ---
 
-**Generated:** 2026-06-11T14:18:24.629Z
+**Generated:** 2026-06-11T15:29:13.381Z
 **Commits analyzed:** 30
 **Project commits listed:** 29
