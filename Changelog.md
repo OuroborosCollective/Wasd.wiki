@@ -6,6 +6,18 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **add Arelorian conversation ZIP context analysis (#1956)** — 2026-06-12 · `8d8bf39`
+- **Merge branch 'main' into docs/conversation-zip-context-best-practices-2026-06-12** — 2026-06-12 · `9a4a0e7`
+- **Implement Ouroboros Emergence System (Phase 11) (#1955)** — 2026-06-12 · `868b08a`
+- **add Arelorian conversation zip context best practices** — 2026-06-12 · `7515d87`
+- **Kausalität, Deterministik, Zeitstempel, Ouroboros, Feld-Lokalität (#1954)** — 2026-06-12 · `b094be2`
+- **Repair/are unit tests 1950 (#1953)** — 2026-06-12 · `91cb129`
+- **regenerate Vite 6 lockfile (#1952)** — 2026-06-12 · `9f0ac07`
+- **regenerate lockfile for Vite 6 (#1951)** — 2026-06-12 · `afc7d2c`
+- **align package specs with lockfile (#1949)** — 2026-06-12 · `7f57810`
+- **align ignoreDeprecations with TypeScript 5** — 2026-06-12 · `b61b2fa`
+- **bump the npm_and_yarn group across 2 directories with 2 updates** — 2026-06-12 · `88bd700`
+- **bump @opentelemetry/sdk-node from 0.57.0 to 0.217.0** — 2026-06-12 · `3bb021c`
 - **update TypeScript to 5.8.0 and other dependencies (#1944)** — 2026-06-12 · `c4473b6`
 - **normalize pnpm minimum release age excludes** — 2026-06-12 · `4e339e4`
 - **fix server profile resolver decorator imports** — 2026-06-12 · `223f705`
@@ -24,21 +36,9 @@
 - **add AutoHeal module system with 4-phase pipeline (#1936)** — 2026-06-12 · `fff54ba`
 - **CI gate now exits non-zero on blocked categories** — 2026-06-12 · `27d113e`
 - **add AutoHeal tests and documentation** — 2026-06-12 · `a8ece5f`
-- **add AutoHeal module system with 4-phase pipeline** — 2026-06-12 · `a3f95c2`
-- **Update analyzeModules.test.ts (#1935)** — 2026-06-12 · `91fafea`
-- **Update analyzeModules.test.ts** — 2026-06-12 · `587fa8e`
-- **wire living world events to 2D chat (#1934)** — 2026-06-12 · `07f33c1`
-- **restore Ouroboros world extraction** — 2026-06-12 · `2d39160`
-- **expose ouroboros engine for route compatibility** — 2026-06-12 · `3130245`
-- **map complete vision API to npc visions** — 2026-06-12 · `5277b9d`
-- **align auto module catalyst tick system types** — 2026-06-12 · `4b9ef06`
-- **restore snapshot composer compatibility API** — 2026-06-12 · `757b436`
-- **use real warfront system in runtime domain port** — 2026-06-12 · `6f0b14c`
-- **restore ouroboros tick singleton accessor** — 2026-06-12 · `6009870`
-- **restore living world public type aliases** — 2026-06-12 · `faf78f0`
 
 ---
 
-**Generated:** 2026-06-12T05:52:24.184Z
+**Generated:** 2026-06-12T18:50:42.988Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
