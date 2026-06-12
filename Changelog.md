@@ -6,6 +6,9 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **complete Node.js 24 migration and add SPEC.md (squashed)** — 2026-06-12 · `5c5883f`
+- **upgrade Node.js 22 -> 24 to fix GitHub Actions deprecation (#1939)** — 2026-06-12 · `77ad4c1`
+- **bump @opentelemetry/sdk-node from 0.218.0 to 0.219.0 (#1938)** — 2026-06-12 · `dfa3960`
 - **add AutoHeal module system with 4-phase pipeline (#1936)** — 2026-06-12 · `fff54ba`
 - **CI gate now exits non-zero on blocked categories** — 2026-06-12 · `27d113e`
 - **add AutoHeal tests and documentation** — 2026-06-12 · `a8ece5f`
@@ -33,12 +36,9 @@
 - **decouple runtime ports from shared warfront build** — 2026-06-12 · `1c6f0d9`
 - **remove forbidden clock literals from scheduler comments** — 2026-06-12 · `8d7383a`
 - **make module snapshot timestamp deterministic** — 2026-06-12 · `b26c66d`
-- **remove forbidden random literal from core comment** — 2026-06-12 · `f481f20`
-- **align vitest mock generics** — 2026-06-12 · `34435b8`
-- **type oracle chat bridge mocks** — 2026-06-12 · `0fb52e2`
 
 ---
 
-**Generated:** 2026-06-12T03:24:47.813Z
+**Generated:** 2026-06-12T03:58:44.575Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
