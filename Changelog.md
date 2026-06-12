@@ -6,6 +6,7 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **back to Node.js 22 (squashed)** — 2026-06-12 · `90fb865`
 - **complete Node.js 24 migration and add SPEC.md (squashed)** — 2026-06-12 · `5c5883f`
 - **upgrade Node.js 22 -> 24 to fix GitHub Actions deprecation (#1939)** — 2026-06-12 · `77ad4c1`
 - **bump @opentelemetry/sdk-node from 0.218.0 to 0.219.0 (#1938)** — 2026-06-12 · `dfa3960`
@@ -35,10 +36,9 @@
 - **emit required choose marker** — 2026-06-12 · `4845cbc`
 - **decouple runtime ports from shared warfront build** — 2026-06-12 · `1c6f0d9`
 - **remove forbidden clock literals from scheduler comments** — 2026-06-12 · `8d7383a`
-- **make module snapshot timestamp deterministic** — 2026-06-12 · `b26c66d`
 
 ---
 
-**Generated:** 2026-06-12T03:58:44.575Z
+**Generated:** 2026-06-12T04:04:41.699Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
