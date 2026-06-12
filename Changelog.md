@@ -6,6 +6,12 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **add AutoHeal module system with 4-phase pipeline (#1936)** — 2026-06-12 · `fff54ba`
+- **CI gate now exits non-zero on blocked categories** — 2026-06-12 · `27d113e`
+- **add AutoHeal tests and documentation** — 2026-06-12 · `a8ece5f`
+- **add AutoHeal module system with 4-phase pipeline** — 2026-06-12 · `a3f95c2`
+- **Update analyzeModules.test.ts (#1935)** — 2026-06-12 · `91fafea`
+- **Update analyzeModules.test.ts** — 2026-06-12 · `587fa8e`
 - **wire living world events to 2D chat (#1934)** — 2026-06-12 · `07f33c1`
 - **restore Ouroboros world extraction** — 2026-06-12 · `2d39160`
 - **expose ouroboros engine for route compatibility** — 2026-06-12 · `3130245`
@@ -30,15 +36,9 @@
 - **remove forbidden random literal from core comment** — 2026-06-12 · `f481f20`
 - **align vitest mock generics** — 2026-06-12 · `34435b8`
 - **type oracle chat bridge mocks** — 2026-06-12 · `0fb52e2`
-- **detect delta suffix pattern** — 2026-06-12 · `93e4c54`
-- **detect delta suffixes without lint false positive** — 2026-06-12 · `052098e`
-- **keep compact priority aliases** — 2026-06-12 · `4f574ed`
-- **restore legacy tick priority scale** — 2026-06-12 · `227b53f`
-- **stabilize vision engine types** — 2026-06-12 · `95a7896`
-- **expose recent world history events** — 2026-06-12 · `001ab68`
 
 ---
 
-**Generated:** 2026-06-12T02:43:50.385Z
+**Generated:** 2026-06-12T03:24:47.813Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
