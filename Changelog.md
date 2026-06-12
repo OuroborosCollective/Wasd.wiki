@@ -6,39 +6,39 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
-- **add deterministic Stitch asset binding** — 2026-06-11 · `e1386d1`
-- **gate Stitch catalog sheets behind manual review** — 2026-06-11 · `20258da`
-- **remove placeholder manual intake file** — 2026-06-11 · `1fbf7b9`
-- **harden WorldTick compatibility declaration** — 2026-06-11 · `5b809d8`
-- **update spatial broadcast test keys** — 2026-06-11 · `bf15e69`
-- **migrate chunk math tests to branded keys** — 2026-06-11 · `92789ef`
-- **repair ouroboros type-only imports** — 2026-06-11 · `09f3f02`
-- **Refactor stitch_atlas_intake test script (#1913)** — 2026-06-11 · `e8ca704`
-- **Refactor stitch_atlas_intake test script** — 2026-06-11 · `a7f299f`
-- **Refactor input handling and documentation in stitch_atlas_intake.py (#1912)** — 2026-06-11 · `2cd6792`
-- **Refactor input handling and documentation in stitch_atlas_intake.py** — 2026-06-11 · `dbb618e`
-- **Update input ZIP handling and validation in workflow (#1911)** — 2026-06-11 · `ad494da`
-- **Update input ZIP handling and validation in workflow** — 2026-06-11 · `7961321`
-- **Add files via upload (#1910)** — 2026-06-11 · `47c25f5`
-- **Add files via upload** — 2026-06-11 · `fba120e`
-- **Create 1 (#1909)** — 2026-06-11 · `e6b4a2b`
-- **Create 1** — 2026-06-11 · `a9683b2`
-- **Update print statement from 'Hello' to 'Goodbye' (#1908)** — 2026-06-11 · `656a84a`
-- **Update print statement from 'Hello' to 'Goodbye'** — 2026-06-11 · `ee321da`
-- **Update GitHub Actions workflow for Stitch Atlas Intake (#1907)** — 2026-06-11 · `3d9e38e`
-- **Update GitHub Actions workflow for Stitch Atlas Intake** — 2026-06-11 · `f19f924`
-- **connect warfront runtime port to thin shell adapter (#1904)** — 2026-06-11 · `25f8827`
-- **Merge branch 'main' into fix/are-warfront-runtime-port** — 2026-06-11 · `5024e44`
-- **add domain runtime ports (#1905)** — 2026-06-11 · `66fc7cc`
-- **stateless audit only fails on push to main, not on PRs** — 2026-06-11 · `3ce5ab8`
-- **connect warfront runtime port to thin shell adapter** — 2026-06-11 · `851af9e`
-- **add domain runtime ports** — 2026-06-11 · `1062dc0`
-- **restore WorldThinShell compatibility surface** — 2026-06-11 · `04c5671`
-- **repair workspace config** — 2026-06-11 · `1ec0011`
-- **WorldThinShell migration + lockfile fix (#1901)** — 2026-06-11 · `57f2594`
+- **wire living world events to 2D chat (#1934)** — 2026-06-12 · `07f33c1`
+- **restore Ouroboros world extraction** — 2026-06-12 · `2d39160`
+- **expose ouroboros engine for route compatibility** — 2026-06-12 · `3130245`
+- **map complete vision API to npc visions** — 2026-06-12 · `5277b9d`
+- **align auto module catalyst tick system types** — 2026-06-12 · `4b9ef06`
+- **restore snapshot composer compatibility API** — 2026-06-12 · `757b436`
+- **use real warfront system in runtime domain port** — 2026-06-12 · `6f0b14c`
+- **restore ouroboros tick singleton accessor** — 2026-06-12 · `6009870`
+- **restore living world public type aliases** — 2026-06-12 · `faf78f0`
+- **align ouroboros connector with history entries** — 2026-06-12 · `14a9472`
+- **remove unused shadow type file** — 2026-06-12 · `748009f`
+- **remove empty ui file** — 2026-06-12 · `47bb008`
+- **restore real shadow adapter causality** — 2026-06-12 · `7a1b5ea`
+- **remove temporary pr notes** — 2026-06-12 · `7b09d18`
+- **restore sovereign truth live panel** — 2026-06-12 · `add2058`
+- **normalize sovereign truth doctype marker** — 2026-06-12 · `5b707f5`
+- **call ouroboros engine with real tick signature** — 2026-06-12 · `e273671`
+- **emit required choose marker** — 2026-06-12 · `4845cbc`
+- **decouple runtime ports from shared warfront build** — 2026-06-12 · `1c6f0d9`
+- **remove forbidden clock literals from scheduler comments** — 2026-06-12 · `8d7383a`
+- **make module snapshot timestamp deterministic** — 2026-06-12 · `b26c66d`
+- **remove forbidden random literal from core comment** — 2026-06-12 · `f481f20`
+- **align vitest mock generics** — 2026-06-12 · `34435b8`
+- **type oracle chat bridge mocks** — 2026-06-12 · `0fb52e2`
+- **detect delta suffix pattern** — 2026-06-12 · `93e4c54`
+- **detect delta suffixes without lint false positive** — 2026-06-12 · `052098e`
+- **keep compact priority aliases** — 2026-06-12 · `4f574ed`
+- **restore legacy tick priority scale** — 2026-06-12 · `227b53f`
+- **stabilize vision engine types** — 2026-06-12 · `95a7896`
+- **expose recent world history events** — 2026-06-12 · `001ab68`
 
 ---
 
-**Generated:** 2026-06-11T21:03:54.950Z
+**Generated:** 2026-06-12T02:43:50.385Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
