@@ -4,8 +4,20 @@
 
 ## Recent Changes
 
-*Latest 28 project changes from 30 eligible commits.*
+*Latest 29 project changes from 30 eligible commits.*
 
+- **restore usable NPC context and mobile chat (#1990)** — 2026-06-13 · `dc3e063`
+- **Visual signature v2 (#1993)** — 2026-06-13 · `29c1b8e`
+- **send real equip intents and refresh snapshots (#1991)** — 2026-06-13 · `05614d5`
+- **cover equipment intent refresh behavior** — 2026-06-13 · `86cccc0`
+- **move equipment action test out of runtime src** — 2026-06-13 · `1d15213`
+- **accept authored equipment metadata in store tests** — 2026-06-13 · `bca1dc9`
+- **feed server equipment snapshot into inventory panel** — 2026-06-13 · `6fe21c3`
+- **guard equipment drag intent click handling** — 2026-06-13 · `389f970`
+- **pass paperdoll snapshot into equipment panel** — 2026-06-13 · `8aa2ee7`
+- **render equipment panel from authoritative snapshots** — 2026-06-13 · `d188f88`
+- **add authoritative unequip dispatcher** — 2026-06-13 · `a2cf1d0`
+- **bind paperdoll slots to game-data truth (#1988)** — 2026-06-13 · `02814bb`
 - **load gathering momentum from game-data (#1987)** — 2026-06-13 · `00435c2`
 - **update road to release after VPS deploy fix** — 2026-06-13 · `c284d9f`
 - **add full-loop smoke test and fix game-data mount** — 2026-06-13 · `c37a469`
@@ -23,20 +35,9 @@
 - **Update watchdog-emitter.ts (#1966)** — 2026-06-13 · `81921ac`
 - **Update watchdog-emitter.ts** — 2026-06-13 · `2c77ac3`
 - **Update watchdog-emitter.ts (#1965)** — 2026-06-13 · `82855be`
-- **Update WATCHDOG_DETERMINISM_VERSION to 3 (#1964)** — 2026-06-13 · `55be29d`
-- **Update WATCHDOG_DETERMINISM_VERSION to 3** — 2026-06-13 · `ebdf1f2`
-- **Update WATCHDOG_DETERMINISM_VERSION to 3 (#1963)** — 2026-06-13 · `9182725`
-- **Refactor NPCSemanticsEngine for improved clarity (#1962)** — 2026-06-12 · `39e8a46`
-- **Refactor NPCSemanticsEngine for improved clarity** — 2026-06-12 · `24d7a2d`
-- **ARE-deterministic implementation with real WebSocket (#1960)** — 2026-06-12 · `f62d30f`
-- **add literal heartbeat cadence check for guard validation (#1959)** — 2026-06-12 · `979177a`
-- **add minimumReleaseAgeExclude for @nodable/entities (#1958)** — 2026-06-12 · `98f4c54`
-- **enforce ARE runtime truth path for Oracle/Ouroboros events (#1957)** — 2026-06-12 · `0af4217`
-- **add Arelorian conversation ZIP context analysis (#1956)** — 2026-06-12 · `8d8bf39`
-- **Merge branch 'main' into docs/conversation-zip-context-best-practices-2026-06-12** — 2026-06-12 · `9a4a0e7`
 
 ---
 
-**Generated:** 2026-06-13T16:49:19.844Z
+**Generated:** 2026-06-13T17:36:30.045Z
 **Commits analyzed:** 30
-**Project commits listed:** 28
+**Project commits listed:** 29
