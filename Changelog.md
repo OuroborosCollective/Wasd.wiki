@@ -6,6 +6,7 @@
 
 *Latest 28 project changes from 30 eligible commits.*
 
+- **load gathering momentum from game-data (#1987)** — 2026-06-13 · `00435c2`
 - **update road to release after VPS deploy fix** — 2026-06-13 · `c284d9f`
 - **add full-loop smoke test and fix game-data mount** — 2026-06-13 · `c37a469`
 - **avoid engine tsc OOM in runtime Docker build (#1983)** — 2026-06-13 · `1967619`
@@ -33,10 +34,9 @@
 - **enforce ARE runtime truth path for Oracle/Ouroboros events (#1957)** — 2026-06-12 · `0af4217`
 - **add Arelorian conversation ZIP context analysis (#1956)** — 2026-06-12 · `8d8bf39`
 - **Merge branch 'main' into docs/conversation-zip-context-best-practices-2026-06-12** — 2026-06-12 · `9a4a0e7`
-- **Implement Ouroboros Emergence System (Phase 11) (#1955)** — 2026-06-12 · `868b08a`
 
 ---
 
-**Generated:** 2026-06-13T16:32:39.178Z
+**Generated:** 2026-06-13T16:49:19.844Z
 **Commits analyzed:** 30
 **Project commits listed:** 28
