@@ -130,4 +130,4 @@ Browser Client (3D/2D)
 
 ---
 
-**Generated**: 2026-06-13T16:25:57.340Z
+**Generated**: 2026-06-13T16:32:39.169Z
