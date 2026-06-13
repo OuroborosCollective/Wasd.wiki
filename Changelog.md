@@ -6,6 +6,7 @@
 
 *Latest 28 project changes from 30 eligible commits.*
 
+- **Repair Living Language System integration for ARE determinism (#1970)** — 2026-06-13 · `308dea3`
 - **Use shared game-data for politics module definitions (#1969)** — 2026-06-13 · `625c701`
 - **Remove wall-clock time from world layout runtime (#1968)** — 2026-06-13 · `b722557`
 - **Harden deterministic watchdog runtime bus (#1967)** — 2026-06-13 · `1d29a34`
@@ -33,10 +34,9 @@
 - **align ignoreDeprecations with TypeScript 5** — 2026-06-12 · `b61b2fa`
 - **bump the npm_and_yarn group across 2 directories with 2 updates** — 2026-06-12 · `88bd700`
 - **bump @opentelemetry/sdk-node from 0.57.0 to 0.217.0** — 2026-06-12 · `3bb021c`
-- **update TypeScript to 5.8.0 and other dependencies (#1944)** — 2026-06-12 · `c4473b6`
 
 ---
 
-**Generated:** 2026-06-12T23:16:59.412Z
+**Generated:** 2026-06-13T05:18:56.107Z
 **Commits analyzed:** 30
 **Project commits listed:** 28
