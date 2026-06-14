@@ -6,6 +6,7 @@
 
 *Latest 29 project changes from 30 eligible commits.*
 
+- **integrate deterministic core tick registration (#2010)** — 2026-06-14 · `8aee82d`
 - **classify and reduce route registry baseline (#2008)** — 2026-06-14 · `28877fb`
 - **add ARE audit infrastructure and runtime contracts (#2007)** — 2026-06-14 · `cbee082`
 - **Enhance InteractionPrompt with visual shortcut hint and accessibility (#2001)** — 2026-06-14 · `d5b9e64`
@@ -34,10 +35,9 @@
 - **anchor context window without tailwind** — 2026-06-13 · `798cb34`
 - **make chat usable on touch devices** — 2026-06-13 · `deab809`
 - **note live npc issue** — 2026-06-13 · `fd559be`
-- **bind paperdoll slots to game-data truth (#1988)** — 2026-06-13 · `02814bb`
 
 ---
 
-**Generated:** 2026-06-14T15:44:15.468Z
+**Generated:** 2026-06-14T15:54:51.059Z
 **Commits analyzed:** 30
 **Project commits listed:** 29
