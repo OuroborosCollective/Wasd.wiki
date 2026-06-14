@@ -6,6 +6,7 @@
 
 *Latest 29 project changes from 30 eligible commits.*
 
+- **classify and reduce route registry baseline (#2008)** — 2026-06-14 · `28877fb`
 - **add ARE audit infrastructure and runtime contracts (#2007)** — 2026-06-14 · `cbee082`
 - **Enhance InteractionPrompt with visual shortcut hint and accessibility (#2001)** — 2026-06-14 · `d5b9e64`
 - **Pr 1999 (#2006)** — 2026-06-14 · `2ce03ed`
@@ -34,10 +35,9 @@
 - **make chat usable on touch devices** — 2026-06-13 · `deab809`
 - **note live npc issue** — 2026-06-13 · `fd559be`
 - **bind paperdoll slots to game-data truth (#1988)** — 2026-06-13 · `02814bb`
-- **load gathering momentum from game-data (#1987)** — 2026-06-13 · `00435c2`
 
 ---
 
-**Generated:** 2026-06-14T12:43:58.396Z
+**Generated:** 2026-06-14T15:44:15.468Z
 **Commits analyzed:** 30
 **Project commits listed:** 29
