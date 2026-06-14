@@ -6,6 +6,7 @@
 
 *Latest 29 project changes from 30 eligible commits.*
 
+- **Fix unprotected administrative endpoints (#1999)** — 2026-06-14 · `741df94`
 - **Loot Canonicalization - Infinite ARE Loot Machine First (#1977) (#1997)** — 2026-06-14 · `100d679`
 - **bump the npm-patch-minor-safe group with 10 updates (#2002)** — 2026-06-14 · `19a1355`
 - **stream and tick live game-data NPCs** — 2026-06-13 · `8019ef0`
@@ -34,10 +35,9 @@
 - **update road to release after VPS deploy fix** — 2026-06-13 · `c284d9f`
 - **add full-loop smoke test and fix game-data mount** — 2026-06-13 · `c37a469`
 - **avoid engine tsc OOM in runtime Docker build (#1983)** — 2026-06-13 · `1967619`
-- **prove NPC Living Duden runtime flow** — 2026-06-13 · `1a12dbf`
 
 ---
 
-**Generated:** 2026-06-14T12:04:56.159Z
+**Generated:** 2026-06-14T12:07:47.709Z
 **Commits analyzed:** 30
 **Project commits listed:** 29
