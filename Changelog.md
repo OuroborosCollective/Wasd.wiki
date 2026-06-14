@@ -6,6 +6,9 @@
 
 *Latest 29 project changes from 30 eligible commits.*
 
+- **add ARE audit infrastructure and runtime contracts (#2007)** — 2026-06-14 · `cbee082`
+- **Enhance InteractionPrompt with visual shortcut hint and accessibility (#2001)** — 2026-06-14 · `d5b9e64`
+- **Pr 1999 (#2006)** — 2026-06-14 · `2ce03ed`
 - **Fix unprotected administrative endpoints (#1999)** — 2026-06-14 · `741df94`
 - **Loot Canonicalization - Infinite ARE Loot Machine First (#1977) (#1997)** — 2026-06-14 · `100d679`
 - **bump the npm-patch-minor-safe group with 10 updates (#2002)** — 2026-06-14 · `19a1355`
@@ -32,12 +35,9 @@
 - **note live npc issue** — 2026-06-13 · `fd559be`
 - **bind paperdoll slots to game-data truth (#1988)** — 2026-06-13 · `02814bb`
 - **load gathering momentum from game-data (#1987)** — 2026-06-13 · `00435c2`
-- **update road to release after VPS deploy fix** — 2026-06-13 · `c284d9f`
-- **add full-loop smoke test and fix game-data mount** — 2026-06-13 · `c37a469`
-- **avoid engine tsc OOM in runtime Docker build (#1983)** — 2026-06-13 · `1967619`
 
 ---
 
-**Generated:** 2026-06-14T12:07:47.709Z
+**Generated:** 2026-06-14T12:43:58.396Z
 **Commits analyzed:** 30
 **Project commits listed:** 29
