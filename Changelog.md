@@ -6,6 +6,7 @@
 
 *Latest 29 project changes from 30 eligible commits.*
 
+- **extract canonical signal balance matrix (#2014)** — 2026-06-14 · `8cbb1af`
 - **integrate biome terrain seed signals (#2013)** — 2026-06-14 · `6a3e7c4`
 - **derive canonical Kappa1000 layer seeds (#2012)** — 2026-06-14 · `9ee12d5`
 - **wire runtime truth through tick registry (#2011)** — 2026-06-14 · `2289de8`
@@ -34,10 +35,9 @@
 - **guard equipment drag intent click handling** — 2026-06-13 · `389f970`
 - **pass paperdoll snapshot into equipment panel** — 2026-06-13 · `8aa2ee7`
 - **render equipment panel from authoritative snapshots** — 2026-06-13 · `d188f88`
-- **add authoritative unequip dispatcher** — 2026-06-13 · `a2cf1d0`
 
 ---
 
-**Generated:** 2026-06-14T16:46:07.106Z
+**Generated:** 2026-06-14T17:15:29.438Z
 **Commits analyzed:** 30
 **Project commits listed:** 29
