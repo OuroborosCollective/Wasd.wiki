@@ -6,6 +6,7 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **implement deterministic NPC lineage truth path** — 2026-06-14 · `d3b2625`
 - **restore README after playbook link (#2021)** — 2026-06-14 · `75588a2`
 - **add green-state agent playbook (#2020)** — 2026-06-14 · `9311d29`
 - **add authoritative activity snapshots (#2019)** — 2026-06-14 · `2631af1`
@@ -35,10 +36,9 @@
 - **Visual signature v2 (#1993)** — 2026-06-13 · `29c1b8e`
 - **send real equip intents and refresh snapshots (#1991)** — 2026-06-13 · `05614d5`
 - **cover equipment intent refresh behavior** — 2026-06-13 · `86cccc0`
-- **move equipment action test out of runtime src** — 2026-06-13 · `1d15213`
 
 ---
 
-**Generated:** 2026-06-14T20:21:21.854Z
+**Generated:** 2026-06-14T21:01:07.909Z
 **Commits analyzed:** 30
 **Project commits listed:** 30

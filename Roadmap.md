@@ -33,7 +33,7 @@ These do not necessarily block a closed alpha, but they define whether the proje
 |---|---|---|
 | Combat and skills | Server-authoritative combat, skills, cooldown/mana, loot and respawn are wired. | Balance stamina/mana/XP curves, improve combat feedback, revive/party edge cases, boss telegraphs, and combat log clarity. |
 | Quest and questlines | Quest/questline systems are active, with fusion echo hooks. | Add richer objective summaries, map pins, quest tracker, branching outcomes, and QA fixtures for multi-step chains. |
-| NPC autonomy | NPC system, memory, relationships, proactive chat, personality beta, game-data loading, and Living Duden speech path exist. | Expand deterministic behavior scenarios, bounded shared memory, reputation effects, refusal/help rules, genealogy, faction memory, and large-NPC load budgets. |
+| NPC autonomy | NPC system, memory, relationships, proactive chat, personality beta, game-data loading, Living Duden speech path, and deterministic genealogy (FamilyHouseRegistry) exist. | Expand deterministic behavior scenarios, bounded shared memory, reputation effects, refusal/help rules, faction memory, and large-NPC load budgets. |
 | Civilization | Bible defines guild -> village -> city -> kingdom -> nation and equal NPC/player civic rights. | Implement settlement lifecycle, law/tax/election flows, NPC/player political parity, territory/biome borders, and protected structure policies. |
 | Economy and Matrix Energy | Economy/Matrix are design pillars; construction contracts are active. | Implement deterministic local markets, scarcity pricing, taxes, trade routes, Matrix Energy sinks/sources, and public works budget flow. |
 | World systems | Chunks, resources, weather/time, terrain adapters, world objects, warfronts, and bosses are wired. | Expand biome depth, dungeon templates, ecological pressure, migration triggers, world boss distance constraints, and streaming boundary tests. |
@@ -48,4 +48,4 @@ These do not necessarily block a closed alpha, but they define whether the proje
 ---
 
 **Source:** docs/ROADMAP_TO_RELEASE.md, docs/PROJECT_STATUS_2026.md
-**Generated:** 2026-06-14T20:21:21.940Z
+**Generated:** 2026-06-14T21:01:08.004Z
