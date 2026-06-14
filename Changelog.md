@@ -6,6 +6,7 @@
 
 *Latest 29 project changes from 30 eligible commits.*
 
+- **derive canonical Kappa1000 layer seeds (#2012)** — 2026-06-14 · `9ee12d5`
 - **wire runtime truth through tick registry (#2011)** — 2026-06-14 · `2289de8`
 - **Fix mixed-language localization in Quest Journal (#2009)** — 2026-06-14 · `7239d9a`
 - **integrate deterministic core tick registration (#2010)** — 2026-06-14 · `8aee82d`
@@ -34,10 +35,9 @@
 - **render equipment panel from authoritative snapshots** — 2026-06-13 · `d188f88`
 - **add authoritative unequip dispatcher** — 2026-06-13 · `a2cf1d0`
 - **record remaining live npc server wiring blockers** — 2026-06-13 · `09b77a8`
-- **anchor context window without tailwind** — 2026-06-13 · `798cb34`
 
 ---
 
-**Generated:** 2026-06-14T16:19:42.248Z
+**Generated:** 2026-06-14T16:31:19.084Z
 **Commits analyzed:** 30
 **Project commits listed:** 29
