@@ -48,4 +48,4 @@ These do not necessarily block a closed alpha, but they define whether the proje
 ---
 
 **Source:** docs/ROADMAP_TO_RELEASE.md, docs/PROJECT_STATUS_2026.md
-**Generated:** 2026-06-14T17:15:29.528Z
+**Generated:** 2026-06-14T20:14:49.877Z

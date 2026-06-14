@@ -6,6 +6,11 @@
 
 *Latest 29 project changes from 30 eligible commits.*
 
+- **add green-state agent playbook (#2020)** — 2026-06-14 · `9311d29`
+- **add authoritative activity snapshots (#2019)** — 2026-06-14 · `2631af1`
+- **validate requirements and snapshot truth (#2018)** — 2026-06-14 · `48cb766`
+- **add staged atomic equip transactions (#2016)** — 2026-06-14 · `f2be5a5`
+- **quiet Vite OXC test warnings (#2015)** — 2026-06-14 · `0964f82`
 - **extract canonical signal balance matrix (#2014)** — 2026-06-14 · `8cbb1af`
 - **integrate biome terrain seed signals (#2013)** — 2026-06-14 · `6a3e7c4`
 - **derive canonical Kappa1000 layer seeds (#2012)** — 2026-06-14 · `9ee12d5`
@@ -30,14 +35,9 @@
 - **send real equip intents and refresh snapshots (#1991)** — 2026-06-13 · `05614d5`
 - **cover equipment intent refresh behavior** — 2026-06-13 · `86cccc0`
 - **move equipment action test out of runtime src** — 2026-06-13 · `1d15213`
-- **accept authored equipment metadata in store tests** — 2026-06-13 · `bca1dc9`
-- **feed server equipment snapshot into inventory panel** — 2026-06-13 · `6fe21c3`
-- **guard equipment drag intent click handling** — 2026-06-13 · `389f970`
-- **pass paperdoll snapshot into equipment panel** — 2026-06-13 · `8aa2ee7`
-- **render equipment panel from authoritative snapshots** — 2026-06-13 · `d188f88`
 
 ---
 
-**Generated:** 2026-06-14T17:15:29.438Z
+**Generated:** 2026-06-14T20:14:49.782Z
 **Commits analyzed:** 30
 **Project commits listed:** 29
