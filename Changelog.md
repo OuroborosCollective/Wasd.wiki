@@ -6,6 +6,8 @@
 
 *Latest 29 project changes from 30 eligible commits.*
 
+- **wire runtime truth through tick registry (#2011)** — 2026-06-14 · `2289de8`
+- **Fix mixed-language localization in Quest Journal (#2009)** — 2026-06-14 · `7239d9a`
 - **integrate deterministic core tick registration (#2010)** — 2026-06-14 · `8aee82d`
 - **classify and reduce route registry baseline (#2008)** — 2026-06-14 · `28877fb`
 - **add ARE audit infrastructure and runtime contracts (#2007)** — 2026-06-14 · `cbee082`
@@ -33,11 +35,9 @@
 - **add authoritative unequip dispatcher** — 2026-06-13 · `a2cf1d0`
 - **record remaining live npc server wiring blockers** — 2026-06-13 · `09b77a8`
 - **anchor context window without tailwind** — 2026-06-13 · `798cb34`
-- **make chat usable on touch devices** — 2026-06-13 · `deab809`
-- **note live npc issue** — 2026-06-13 · `fd559be`
 
 ---
 
-**Generated:** 2026-06-14T15:54:51.059Z
+**Generated:** 2026-06-14T16:19:42.248Z
 **Commits analyzed:** 30
 **Project commits listed:** 29
