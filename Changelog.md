@@ -4,8 +4,9 @@
 
 ## Recent Changes
 
-*Latest 29 project changes from 30 eligible commits.*
+*Latest 30 project changes from 30 eligible commits.*
 
+- **restore README after playbook link (#2021)** — 2026-06-14 · `75588a2`
 - **add green-state agent playbook (#2020)** — 2026-06-14 · `9311d29`
 - **add authoritative activity snapshots (#2019)** — 2026-06-14 · `2631af1`
 - **validate requirements and snapshot truth (#2018)** — 2026-06-14 · `48cb766`
@@ -38,6 +39,6 @@
 
 ---
 
-**Generated:** 2026-06-14T20:14:49.782Z
+**Generated:** 2026-06-14T20:21:21.854Z
 **Commits analyzed:** 30
-**Project commits listed:** 29
+**Project commits listed:** 30
