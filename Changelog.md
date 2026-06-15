@@ -6,6 +6,7 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **add market state** — 2026-06-15 · `112e717`
 - **derive runtime civic state from world surface** — 2026-06-15 · `67a7a47`
 - **complete performance budget gate** — 2026-06-15 · `1d27c65`
 - **restore 2d deploy verification** — 2026-06-15 · `72746ec`
@@ -35,10 +36,9 @@
 - **add green-state agent playbook (#2020)** — 2026-06-14 · `9311d29`
 - **add authoritative activity snapshots (#2019)** — 2026-06-14 · `2631af1`
 - **validate requirements and snapshot truth (#2018)** — 2026-06-14 · `48cb766`
-- **add staged atomic equip transactions (#2016)** — 2026-06-14 · `f2be5a5`
 
 ---
 
-**Generated:** 2026-06-15T03:09:17.626Z
+**Generated:** 2026-06-15T07:30:46.123Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
