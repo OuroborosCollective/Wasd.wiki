@@ -4,61 +4,73 @@
 
 | Item | Status |
 |------|--------|
-| Monorepo layout | `client/` (Vite + Babylon.js), `client-2d/` (PixiJS v7 + React), `server/` (Express + WebSocket), `game-data/` (authoritative JSON content) |
+| Monorepo layout | `client/` (Vite + Babylon.js), `apps/client-2d/` (PixiJS v7 + React), `server/` (Express + WebSocket), `game-data/` (authoritative JSON content) |
 | Main server loop | `server/src/core/WorldTick.ts` at ~100 ms sim tick |
 | Main client entry | `client/src/main.ts` |
 | 2D client entry | `apps/client-2d/src/App.tsx` |
 | Primary rendering (3D) | Babylon.js (`@babylonjs/core` + loaders + materials + addons) |
 | Primary rendering (2D) | PixiJS v7 + React UI (`apps/client-2d/`) |
 | Networking | WebSocket (`ws`) via `server/src/networking/WebSocketServer.ts` |
-| **Manifest System** | Deterministic server-authoritative state via hash chain in `server/src/core/manifest/`; client divergence detection in `apps/client-2d/src/manifest/`; resync API at `/api/manifest/*` |
+| Manifest System | Deterministic server-authoritative state via hash chain in `server/src/core/manifest/`; client divergence detection in `apps/client-2d/src/manifest/`; resync API at `/api/manifest/*` |
 | Data content root | `game-data/` by default, optional published pack via `USE_PUBLISHED_CONTENT` / `CONTENT_PACK_DIR` |
 
 | Item | Status |
 |------|--------|
-| Server auth verification | Supabase JWT flow (`USE_SUPABASE_WS_LOGIN`, `REQUIRE_SUPABASE_AUTH`, guest/dev toggles) |
-| Client auth provider | `VITE_AUTH_PROVIDER` supports `supabase` or `none`; auto mode resolves to Supabase if `VITE_SUPABASE_*` is configured |
-| Persistence drivers | `PERSISTENCE_DRIVER`: `auto` / `postgres` / `file` (auto prefers Postgres if DB configured, else JSON fallback) |
-| JSON fallback | `PLAYER_SAVE_FILE` (default under `data/`) |
-| Redis usage | Optional (`ioredis`) for cache/chat relay paths, graceful fallback when unset |
-| Health endpoint | `GET /health` includes auth, persistence, playtester, self-healing, and content-root summary |
+| Server auth verification | Supabase JWT flow with guest/dev toggles. Public release lockdown tracked by #2040. |
+| Client auth provider | `VITE_AUTH_PROVIDER` supports `supabase` or `none`; auto mode resolves to Supabase if configured. |
+| Persistence drivers | `PERSISTENCE_DRIVER`: `auto` / `postgres` / `file`. Backup/restore proof tracked by #2039. |
+| JSON fallback | `PLAYER_SAVE_FILE` default under `data/`. |
+| Redis usage | Optional (`ioredis`) for cache/chat relay paths, graceful fallback when unset. |
+| Health endpoint | `GET /health` includes auth, persistence, playtester, self-healing and content-root summary. Release observability tracked by #2049. |
 
 | Domain | Live status |
 |--------|-------------|
-| Players/combat | Player movement, target selection, attack handling, skill usage, cooldown/mana flow, death/respawn are wired in `WorldTick` + combat/skill modules |
-| Inventory/equipment/loot | Inventory stacks, equip/unequip, loot drop + pickup and sync are active |
-| **Anti-Ninja Loot Lock** | Loot ownership with 60-second kill lock (600 ticks at 10Hz); `LootDirector` enforces causality guard via `ownerId` + `lockedUntilTick` |
-| **Player Stats Sync** | Server-authoritative XP/level tracking via `PlayerStatsDirector`; RuneScape XP formula (50 × level^1.4); `player_stats_snapshot` broadcast via WebSocket |
-| Quest system | Quest start/progression/sync and talk/collect/combat updates are active |
-| Questline system | Questline engine + bridge and unlock propagation are wired |
-| NPC runtime | `NPCSystem` + memory cache/persistence + relationships + proactive chat are wired |
-| Ouroboros agents | `OuroborosEngine` is instantiated and ticked from `WorldTick` |
-| World systems | Chunks, observers, world objects, weather/time, terrain adapters are wired |
-| Resource entities | Deterministic RESOURCE entities with KAPPA-grid alignment via `ChunkModificationDirector` + `ResourcePopulator` |
-| Storage system | `StorageEntity` entities with inventory, `open_storage`/`transfer_item` handlers in WorldTick |
-| Warfront | `WarfrontSystem` lifecycle, status pushes, reward claims are wired |
-| World boss | `WorldBossDungeonSystem` encounter flow and ranking summaries are wired |
-| Vote system | Vote banner/session/status and reward claims are wired |
-| Crafting | Crafting system is wired through server message handlers |
-| Admin content tools | `/api/admin/content/*` routes + `/admin-content.html` are active |
+| Players/combat | Movement, target selection, attack handling, skill usage, cooldown/mana flow, death/respawn are wired. Balance/UI hardening remains open. |
+| Inventory/equipment/loot | Inventory stacks, equip/unequip, loot drop + pickup and sync are active. |
+| Canonical loot truth | Production path is `LootDirector -> ProceduralLootMachine -> loot_delta`. Legacy `LootSystem` is quarantined; PR #2036 restricts its constructor further. |
+| Player Stats Sync | Server-authoritative XP/level tracking via `PlayerStatsDirector`; `player_stats_snapshot` broadcast via WebSocket. |
+| Quest system | Quest start/progression/sync and talk/collect/combat updates are active. |
+| Questline system | Questline engine + bridge and unlock propagation are wired. |
+| NPC runtime | `NPCSystem`, memory cache/persistence, relationships, proactive chat and game-data loading are wired. |
+| Living Duden / NPC speech | Runtime language content loads from `game-data/language`; 2D NPC interaction emits runtime dialogue packets. |
+| Lineage runtime | FamilyHouseRegistry, birth journal, replay, LineageTickRunner, snapshot bridge and visible-POI runtime provider exist. |
+| Lineage worldSurface | Server projects houses/nodes into `liveGameplaySnapshot.worldSurface`; 2D renders markers; 3D rendering tracked by #2046. |
+| Ouroboros agents | `OuroborosEngine` is instantiated and ticked from `WorldTick`. |
+| World systems | Chunks, observers, world objects, weather/time and terrain adapters are wired. |
+| Resource entities | Deterministic resource nodes and chunk coordinates are wired; remaining deterministic audit cleanup tracked by #2041. |
+| Storage system | `StorageEntity` entities with inventory, `open_storage`/`transfer_item` handlers in WorldTick. |
+| Warfront | `WarfrontSystem` lifecycle, status pushes and reward claims are wired. |
+| World boss | `WorldBossDungeonSystem` encounter flow and ranking summaries are wired. |
+| Vote system | Vote banner/session/status and reward claims are wired. |
+| Crafting | Server-authoritative starter crafting loop is wired and visible in snapshots/UI. |
+| Admin content tools | `/api/admin/content/*` routes + `/admin-content.html` are active. |
+
+| Issue | Purpose |
+|---:|---|
+| #2038 | Repeatable production deploy and live verification gate |
+| #2039 | Persistence backup and restore proof |
+| #2040 | Production auth and session hardening |
+| #2041 | Remaining deterministic audit violations |
+| #2042 | Mobile and browser performance budget |
+| #2043 | Player-facing UI coverage for critical gameplay |
+| #2044 | Audited release content pack and asset license proof |
+| #2045 | Required full-loop E2E and release smoke gate |
+| #2046 | Render lineage worldSurface in the 3D client |
+| #2050 | Runtime civic state from tick and house data |
+| #2047 | Runtime market pricing from resource state |
+| #2048 | Item provenance, trading and anti-duplication audit |
+| #2049 | Runtime observability and release SLO dashboard |
 
 | Item | Status |
 |------|--------|
 | Playtester runtime | `AutonomousPlaytester` enabled by `PLAYTESTER_ENABLED` |
 | Monitor mode default | `PLAYTESTER_MONITOR_MODE=webrtc` |
-| Viewer page | `/playtester-monitor.html` (lightweight stream viewer) |
-| Publisher page | `/playtester-render-publisher.html` (render publisher) |
+| Viewer page | `/playtester-monitor.html` |
+| Publisher page | `/playtester-render-publisher.html` |
 | Signaling | `PlaytesterWebRTCSignaling` at `PLAYTESTER_MONITOR_SIGNAL_PATH` |
-| Legacy dev mode | Optional `?mode=local3d` path kept as dev-only fallback |
-
-| Integration | Status |
-|------------|--------|
-| Quest Echo Director | Active via `GameplayFusionDirector` + `WorldTick.tickFusionIntegrations()`; generates quest echo beacons from active quest context |
-| Adaptive Quest Scene Profiles | Active via `GameplayFusionDirector` adaptive profile/override logic; hooked into NPC/world object GLB resolution |
-| Construction Contracts | Active contract lifecycle from admin model needs to NPC assignment/completion flow |
-| Scope | Applies outside playtester as part of live autonomous NPC runtime tick |
+| Release reporting | Open under #2049 |
 
 ---
 
 **Last Updated:** 2026-06-15
-**Commit:** `a7b7ce49`
+**Commit:** `a8c28000`

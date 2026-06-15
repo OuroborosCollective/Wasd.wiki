@@ -6,6 +6,10 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **align roadmap checklist and open integration issues (#2051)** — 2026-06-15 · `a8c2800`
+- **restrict legacy loot construction (#2036)** — 2026-06-15 · `c3cff1a`
+- **Refactor content data root resolution logic (#2037)** — 2026-06-15 · `a853ca2`
+- **Refactor content data root resolution logic** — 2026-06-15 · `999894f`
 - **quarantine legacy item generation authority (#2034)** — 2026-06-15 · `a7b7ce4`
 - **record legacy loot quarantine for issue 1984** — 2026-06-15 · `49a9ee1`
 - **prove legacy loot system quarantine** — 2026-06-15 · `b77b22d`
@@ -32,13 +36,9 @@
 - **extract canonical signal balance matrix (#2014)** — 2026-06-14 · `8cbb1af`
 - **integrate biome terrain seed signals (#2013)** — 2026-06-14 · `6a3e7c4`
 - **derive canonical Kappa1000 layer seeds (#2012)** — 2026-06-14 · `9ee12d5`
-- **wire runtime truth through tick registry (#2011)** — 2026-06-14 · `2289de8`
-- **Fix mixed-language localization in Quest Journal (#2009)** — 2026-06-14 · `7239d9a`
-- **integrate deterministic core tick registration (#2010)** — 2026-06-14 · `8aee82d`
-- **classify and reduce route registry baseline (#2008)** — 2026-06-14 · `28877fb`
 
 ---
 
-**Generated:** 2026-06-15T02:01:13.841Z
+**Generated:** 2026-06-15T02:32:45.978Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
