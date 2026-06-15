@@ -6,6 +6,8 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **restore 2d deploy verification** — 2026-06-15 · `72746ec`
+- **Fix VPS runtime imports for shared world modules (#2052)** — 2026-06-15 · `863604d`
 - **align roadmap checklist and open integration issues (#2051)** — 2026-06-15 · `a8c2800`
 - **restrict legacy loot construction (#2036)** — 2026-06-15 · `c3cff1a`
 - **Refactor content data root resolution logic (#2037)** — 2026-06-15 · `a853ca2`
@@ -34,11 +36,9 @@
 - **add staged atomic equip transactions (#2016)** — 2026-06-14 · `f2be5a5`
 - **quiet Vite OXC test warnings (#2015)** — 2026-06-14 · `0964f82`
 - **extract canonical signal balance matrix (#2014)** — 2026-06-14 · `8cbb1af`
-- **integrate biome terrain seed signals (#2013)** — 2026-06-14 · `6a3e7c4`
-- **derive canonical Kappa1000 layer seeds (#2012)** — 2026-06-14 · `9ee12d5`
 
 ---
 
-**Generated:** 2026-06-15T02:32:45.978Z
+**Generated:** 2026-06-15T02:48:22.085Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
