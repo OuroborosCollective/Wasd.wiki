@@ -6,6 +6,7 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **complete performance budget gate** — 2026-06-15 · `1d27c65`
 - **restore 2d deploy verification** — 2026-06-15 · `72746ec`
 - **Fix VPS runtime imports for shared world modules (#2052)** — 2026-06-15 · `863604d`
 - **align roadmap checklist and open integration issues (#2051)** — 2026-06-15 · `a8c2800`
@@ -35,10 +36,9 @@
 - **validate requirements and snapshot truth (#2018)** — 2026-06-14 · `48cb766`
 - **add staged atomic equip transactions (#2016)** — 2026-06-14 · `f2be5a5`
 - **quiet Vite OXC test warnings (#2015)** — 2026-06-14 · `0964f82`
-- **extract canonical signal balance matrix (#2014)** — 2026-06-14 · `8cbb1af`
 
 ---
 
-**Generated:** 2026-06-15T02:48:22.085Z
+**Generated:** 2026-06-15T02:57:46.856Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
