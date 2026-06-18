@@ -6,39 +6,39 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
-- **update health endpoint** — 2026-06-15 · `1d7fc98`
-- **add market state** — 2026-06-15 · `112e717`
-- **derive runtime civic state from world surface** — 2026-06-15 · `67a7a47`
-- **complete performance budget gate** — 2026-06-15 · `1d27c65`
-- **restore 2d deploy verification** — 2026-06-15 · `72746ec`
-- **Fix VPS runtime imports for shared world modules (#2052)** — 2026-06-15 · `863604d`
-- **align roadmap checklist and open integration issues (#2051)** — 2026-06-15 · `a8c2800`
-- **restrict legacy loot construction (#2036)** — 2026-06-15 · `c3cff1a`
-- **Refactor content data root resolution logic (#2037)** — 2026-06-15 · `a853ca2`
-- **Refactor content data root resolution logic** — 2026-06-15 · `999894f`
-- **quarantine legacy item generation authority (#2034)** — 2026-06-15 · `a7b7ce4`
-- **record legacy loot quarantine for issue 1984** — 2026-06-15 · `49a9ee1`
-- **prove legacy loot system quarantine** — 2026-06-15 · `b77b22d`
-- **quarantine legacy loot system behind explicit opt-in** — 2026-06-15 · `c49c070`
-- **remove volatile deterministic hardcodes (#2033)** — 2026-06-15 · `aedce72`
-- **derive lineage runtime state from visible POIs (#2032)** — 2026-06-15 · `3cfc98b`
-- **register lineage runtime state provider (#2031)** — 2026-06-15 · `72feb85`
-- **trigger lineage births before gameplay snapshots (#2030)** — 2026-06-15 · `6b575d3`
-- **drive lineage births from runtime tick state (#2029)** — 2026-06-15 · `576fc1c`
-- **render lineage surface from runtime journal (#2028)** — 2026-06-15 · `d8a809f`
-- **expose lineage world surface to clients (#2026)** — 2026-06-15 · `7bd1739`
-- **Refactor OuroborosPulseView for optional frames (#2027)** — 2026-06-15 · `b1f89ff`
-- **Refactor OuroborosPulseView for optional frames** — 2026-06-15 · `552e50e`
-- **harden lineage replay (#2025)** — 2026-06-14 · `9e1dde3`
-- **add lineage runtime replay architecture (#2024)** — 2026-06-14 · `6dc447a`
-- **persist lineage birth events through provider** — 2026-06-14 · `02e1ebf`
-- **implement deterministic NPC lineage truth path** — 2026-06-14 · `d3b2625`
-- **restore README after playbook link (#2021)** — 2026-06-14 · `75588a2`
-- **add green-state agent playbook (#2020)** — 2026-06-14 · `9311d29`
-- **add authoritative activity snapshots (#2019)** — 2026-06-14 · `2631af1`
+- **expose runtime dataflow gaps (#2108)** — 2026-06-18 · `6876084`
+- **fix client 2d render buffer (#2106)** — 2026-06-18 · `f55b35b`
+- **bump multer from 2.1.1 to 2.2.0 (#2112)** — 2026-06-18 · `79254c4`
+- **close release authority snapshot path** — 2026-06-18 · `abb16d4`
+- **feat quests load additive resource expansion quests (#2105)** — 2026-06-18 · `70721f6`
+- **cover additive resource quest loader** — 2026-06-18 · `9a341dd`
+- **expand resource quest chain data** — 2026-06-18 · `36fc9d6`
+- **load additive resource quest data** — 2026-06-18 · `bae0b53`
+- **resource processing and regional work orders** — 2026-06-16 · `9c16828`
+- **complete economy resource and item truth runtime (#2094)** — 2026-06-16 · `d60a935`
+- **finish deterministic runtime audit cleanup (#2092)** — 2026-06-16 · `84208da`
+- **run autonomous CI layer gates on all pull requests (#2089)** — 2026-06-16 · `e42d37b`
+- **run autonomous layer on all pull requests (#2088)** — 2026-06-16 · `b3303e8`
+- **add deterministic resource ecology runtime (#2087)** — 2026-06-16 · `1b7bb4e`
+- **Remove direct wall-clock JWT timestamp (#2086)** — 2026-06-16 · `a2072df`
+- **Harden admin endpoints and production secrets** — 2026-06-16 · `c862a8a`
+- **Optimize persistence canonicalization** — 2026-06-15 · `bb5fe70`
+- **add social and legend contracts (#2083)** — 2026-06-15 · `d8f2dff`
+- **cover session expiry and ws limits (#2082)** — 2026-06-15 · `7e4a166`
+- **English translations and ESC hint for interaction overlays (#2066)** — 2026-06-15 · `dbae36d`
+- **align websocket identity (#2069)** — 2026-06-15 · `9c97ff5`
+- **require explicit production player fallback (#2068)** — 2026-06-15 · `777d55d`
+- **add item transfer service (#2067)** — 2026-06-15 · `36ebe26`
+- **add origin movement audit trail (#2065)** — 2026-06-15 · `4e4093b`
+- **share phrase genome registry (#2064)** — 2026-06-15 · `7cc8ee6`
+- **load phrase genomes from game data (#2063)** — 2026-06-15 · `8b7e62f`
+- **mark shadow telemetry as side channel (#2062)** — 2026-06-15 · `8e9af54`
+- **harden deterministic speech path (#2061)** — 2026-06-15 · `60d7e53`
+- **resolverize deterministic runtime audit inputs (#2060)** — 2026-06-15 · `1da4ba6`
+- **Equipment Truth Path - Invalid Rejection + UI Side-Channel (#2059)** — 2026-06-15 · `d7ea96c`
 
 ---
 
-**Generated:** 2026-06-15T07:43:38.502Z
+**Generated:** 2026-06-18T12:13:10.663Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
