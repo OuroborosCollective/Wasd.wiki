@@ -6,8 +6,8 @@
 
 | Layer | Module Count |
 |-------|-------------|
-| Server | 1362 |
-| Client 2D | 258 |
+| Server | 1379 |
+| Client 2D | 261 |
 | Shared | 42 |
 
 ## System Graph
@@ -91,8 +91,8 @@ graph TD
 | A I Service | `/server/src/ai/services/AIService.ts` |
 | Oracle Endpoint | `/server/src/api/OracleEndpoint.ts` |
 
-*... and 1347 more modules*
+*... and 1364 more modules*
 
 ---
 
-**Generated:** 2026-06-18T12:13:10.749Z
+**Generated:** 2026-06-20T06:45:00.385Z

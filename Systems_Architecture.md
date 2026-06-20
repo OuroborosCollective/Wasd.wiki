@@ -105,8 +105,8 @@ Browser Client (3D/2D)
 
 | Layer | Modules |
 |-------|--------|
-| Server | 1362 |
-| Client 2D | 258 |
+| Server | 1379 |
+| Client 2D | 261 |
 | Shared | 42 |
 
 ### Server Architecture
@@ -126,8 +126,8 @@ Browser Client (3D/2D)
 | A I Service Skill Tool | 5 |
 | Autonomous Bugfix Agent | 3 |
 
-*... and 1352 more*
+*... and 1369 more*
 
 ---
 
-**Generated**: 2026-06-18T12:13:10.655Z
+**Generated**: 2026-06-20T06:45:00.266Z

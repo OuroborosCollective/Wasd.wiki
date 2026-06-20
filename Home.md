@@ -146,5 +146,5 @@ pnpm run test
 ---
 
 **Status:** Living Wiki — Auto-generated from project knowledge
-**Last Updated:** 2026-06-18
+**Last Updated:** 2026-06-20
 **Version:** 1.0.0
