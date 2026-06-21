@@ -6,6 +6,10 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **Simplify navigation to use pages array (#2160)** — 2026-06-21 · `15b483e`
+- **Simplify navigation to use pages array format** — 2026-06-21 · `64c396f`
+- **Fix navigation to use object format (#2159)** — 2026-06-21 · `3c54ffb`
+- **Fix navigation to use object format instead of array** — 2026-06-21 · `2df69e6`
 - **Fix docs.json with navigation and colors (#2158)** — 2026-06-21 · `8ee00f1`
 - **Fix docs.json structure with navigation and colors** — 2026-06-21 · `838f86d`
 - **Use valid Mintlify theme 'mint' (#2157)** — 2026-06-21 · `2907ae6`
@@ -32,13 +36,9 @@
 - **Extend runtime validation to more system points** — 2026-06-18 · `31af3a8`
 - **Add runtime validation checks for ARE-Logic and data flow** — 2026-06-18 · `eacb3ca`
 - **quiet audit checkout output** — 2026-06-18 · `84913ea`
-- **keep admin handler synchronous** — 2026-06-18 · `e58300e`
-- **type admin handlers as request handlers** — 2026-06-18 · `c3622ec`
-- **expose server typecheck errors** — 2026-06-18 · `7cf7676`
-- **rate-limit asset pipeline auth routes** — 2026-06-18 · `7deae79`
 
 ---
 
-**Generated:** 2026-06-21T05:16:39.000Z
+**Generated:** 2026-06-21T05:23:28.781Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
