@@ -6,6 +6,8 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **Fix docs.json with navigation and colors (#2158)** — 2026-06-21 · `8ee00f1`
+- **Fix docs.json structure with navigation and colors** — 2026-06-21 · `838f86d`
 - **Use valid Mintlify theme 'mint' (#2157)** — 2026-06-21 · `2907ae6`
 - **Use valid Mintlify theme 'mint' instead of hex color** — 2026-06-21 · `3172b48`
 - **Rename mintlify.json to docs.json (#2156)** — 2026-06-21 · `c666b67`
@@ -34,11 +36,9 @@
 - **type admin handlers as request handlers** — 2026-06-18 · `c3622ec`
 - **expose server typecheck errors** — 2026-06-18 · `7cf7676`
 - **rate-limit asset pipeline auth routes** — 2026-06-18 · `7deae79`
-- **type asset brain handlers and rate-limit auth routes** — 2026-06-18 · `927842c`
-- **avoid returning express responses from asset pipeline handlers** — 2026-06-18 · `de8dfc3`
 
 ---
 
-**Generated:** 2026-06-21T05:12:21.869Z
+**Generated:** 2026-06-21T05:16:39.000Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
