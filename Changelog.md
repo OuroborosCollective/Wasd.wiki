@@ -6,6 +6,8 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **Rename mintlify.json to docs.json (#2156)** — 2026-06-21 · `c666b67`
+- **Rename mintlify.json to docs.json for Mintlify compatibility** — 2026-06-21 · `4fe41d4`
 - **Fix Mintlify paths** — 2026-06-21 · `9602b1c`
 - **Fix Mintlify navigation paths and internal links** — 2026-06-21 · `01f7516`
 - **Add Mintlify documentation** — 2026-06-21 · `f667f76`
@@ -34,11 +36,9 @@
 - **avoid returning express responses from asset pipeline handlers** — 2026-06-18 · `de8dfc3`
 - **type sovereign deploy admin handler** — 2026-06-18 · `47f64f8`
 - **type client2d asset admin handler** — 2026-06-18 · `ebdea22`
-- **type vote admin handlers** — 2026-06-18 · `7619645`
-- **add typed admin request handler adapters** — 2026-06-18 · `c9fc708`
 
 ---
 
-**Generated:** 2026-06-21T04:55:26.688Z
+**Generated:** 2026-06-21T05:10:20.722Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
