@@ -6,6 +6,10 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **Update social links and homepage URL (#2163)** — 2026-06-21 · `9c15c03`
+- **Update social links and homepage** — 2026-06-21 · `2901979`
+- **Style polish with Cyber-Zen aesthetic (#2162)** — 2026-06-21 · `f9ee29f`
+- **Style polish with Cyber-Zen aesthetic** — 2026-06-21 · `73a0370`
 - **Add Truth Path Contract and fix API documentation (#2161)** — 2026-06-21 · `11d1ddc`
 - **Add Truth Path Contract and fix API documentation** — 2026-06-21 · `5d0a444`
 - **Simplify navigation to use pages array (#2160)** — 2026-06-21 · `15b483e`
@@ -32,13 +36,9 @@
 - **expose discovered camp quest offers in live snapshot** — 2026-06-19 · `b1de12f`
 - **add deterministic camp quest director** — 2026-06-19 · `513608b`
 - **optimize AREStateCompiler change detection (#2127)** — 2026-06-19 · `9efd422`
-- **Remove Date.now() reference from RuntimeValidation comment (#2125)** — 2026-06-18 · `b46c01d`
-- **Remove Date.now() reference from comment in RuntimeValidation** — 2026-06-18 · `168896b`
-- **Add runtime validation checks for ARE-Logic and data flow (#2124)** — 2026-06-18 · `b094af8`
-- **Extend runtime validation to more system points** — 2026-06-18 · `31af3a8`
 
 ---
 
-**Generated:** 2026-06-21T05:34:15.822Z
+**Generated:** 2026-06-21T05:41:13.043Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
