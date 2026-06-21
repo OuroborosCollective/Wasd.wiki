@@ -6,6 +6,8 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **Fix Mintlify paths** — 2026-06-21 · `9602b1c`
+- **Fix Mintlify navigation paths and internal links** — 2026-06-21 · `01f7516`
 - **Add Mintlify documentation** — 2026-06-21 · `f667f76`
 - **Add Mintlify product documentation for Areloria WASD** — 2026-06-21 · `c391331`
 - **bump the npm-patch-minor-safe group with 25 updates (#2149)** — 2026-06-21 · `2353525`
@@ -34,11 +36,9 @@
 - **type client2d asset admin handler** — 2026-06-18 · `ebdea22`
 - **type vote admin handlers** — 2026-06-18 · `7619645`
 - **add typed admin request handler adapters** — 2026-06-18 · `c9fc708`
-- **type asset pipeline auth handlers** — 2026-06-18 · `e2dc77f`
-- **type glb auth handlers** — 2026-06-18 · `93e7b09`
 
 ---
 
-**Generated:** 2026-06-21T04:53:22.609Z
+**Generated:** 2026-06-21T04:55:26.688Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
