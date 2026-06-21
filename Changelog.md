@@ -6,6 +6,8 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **Use valid Mintlify theme 'mint' (#2157)** — 2026-06-21 · `2907ae6`
+- **Use valid Mintlify theme 'mint' instead of hex color** — 2026-06-21 · `3172b48`
 - **Rename mintlify.json to docs.json (#2156)** — 2026-06-21 · `c666b67`
 - **Rename mintlify.json to docs.json for Mintlify compatibility** — 2026-06-21 · `4fe41d4`
 - **Fix Mintlify paths** — 2026-06-21 · `9602b1c`
@@ -34,11 +36,9 @@
 - **rate-limit asset pipeline auth routes** — 2026-06-18 · `7deae79`
 - **type asset brain handlers and rate-limit auth routes** — 2026-06-18 · `927842c`
 - **avoid returning express responses from asset pipeline handlers** — 2026-06-18 · `de8dfc3`
-- **type sovereign deploy admin handler** — 2026-06-18 · `47f64f8`
-- **type client2d asset admin handler** — 2026-06-18 · `ebdea22`
 
 ---
 
-**Generated:** 2026-06-21T05:10:20.722Z
+**Generated:** 2026-06-21T05:12:21.869Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
