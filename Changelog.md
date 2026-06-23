@@ -6,6 +6,10 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **optimize QuestEngine sync via single-pass inventory counts (#2171)** — 2026-06-23 · `032e0d8`
+- **optimize QuestEngine sync + align pnpm version** — 2026-06-22 · `d44de38`
+- **optimize QuestEngine sync via single-pass inventory counts** — 2026-06-22 · `8b18b41`
+- **make asset binding fallback ids deterministic** — 2026-06-21 · `a9d80db`
 - **Update social links and homepage URL (#2163)** — 2026-06-21 · `9c15c03`
 - **Update social links and homepage** — 2026-06-21 · `2901979`
 - **Style polish with Cyber-Zen aesthetic (#2162)** — 2026-06-21 · `f9ee29f`
@@ -32,13 +36,9 @@
 - **add ARE release state audit gate** — 2026-06-20 · `f0397f9`
 - **add deterministic camp daily quest offers (#2130)** — 2026-06-19 · `55fab56`
 - **narrow camp quest poi types** — 2026-06-19 · `7d01971`
-- **cover deterministic camp quest offers** — 2026-06-19 · `37d8913`
-- **expose discovered camp quest offers in live snapshot** — 2026-06-19 · `b1de12f`
-- **add deterministic camp quest director** — 2026-06-19 · `513608b`
-- **optimize AREStateCompiler change detection (#2127)** — 2026-06-19 · `9efd422`
 
 ---
 
-**Generated:** 2026-06-21T05:41:13.043Z
+**Generated:** 2026-06-23T02:25:18.531Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
