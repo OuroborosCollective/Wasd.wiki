@@ -6,6 +6,10 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **add June 23 2026 changelog (#2174)** — 2026-06-23 · `c951b7b`
+- **satisfy stateless determinism audit (#2173)** — 2026-06-23 · `b7c2c59`
+- **add server-authoritative camp quest delivery (#2143)** — 2026-06-23 · `8557dbd`
+- **resolve release hard blockers with ARE runtime truth (#2140)** — 2026-06-23 · `d9d54f1`
 - **optimize QuestEngine sync via single-pass inventory counts (#2171)** — 2026-06-23 · `032e0d8`
 - **optimize QuestEngine sync + align pnpm version** — 2026-06-22 · `d44de38`
 - **optimize QuestEngine sync via single-pass inventory counts** — 2026-06-22 · `8b18b41`
@@ -32,13 +36,9 @@
 - **Add Mintlify product documentation for Areloria WASD** — 2026-06-21 · `c391331`
 - **bump the npm-patch-minor-safe group with 25 updates (#2149)** — 2026-06-21 · `2353525`
 - **server typecheck adapters** — 2026-06-20 · `7c72166`
-- **relax admin middleware route adapter overloads** — 2026-06-20 · `775ad23`
-- **add ARE release state audit gate** — 2026-06-20 · `f0397f9`
-- **add deterministic camp daily quest offers (#2130)** — 2026-06-19 · `55fab56`
-- **narrow camp quest poi types** — 2026-06-19 · `7d01971`
 
 ---
 
-**Generated:** 2026-06-23T02:25:18.531Z
+**Generated:** 2026-06-23T06:47:17.891Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
