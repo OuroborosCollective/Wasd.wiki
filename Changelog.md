@@ -6,6 +6,7 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **log deterministic visual asset ordering fix (#2187)** — 2026-06-24 · `d6db5ae`
 - **deterministic visual asset ordering** — 2026-06-24 · `2fc67b5`
 - **harden client 2d renderer gates** — 2026-06-24 · `840b783`
 - **add client 2d render check** — 2026-06-24 · `fea62ff`
@@ -35,10 +36,9 @@
 - **Use valid Mintlify theme 'mint' instead of hex color** — 2026-06-21 · `3172b48`
 - **Rename mintlify.json to docs.json (#2156)** — 2026-06-21 · `c666b67`
 - **Rename mintlify.json to docs.json for Mintlify compatibility** — 2026-06-21 · `4fe41d4`
-- **Fix Mintlify paths** — 2026-06-21 · `9602b1c`
 
 ---
 
-**Generated:** 2026-06-24T13:46:39.031Z
+**Generated:** 2026-06-24T13:52:41.201Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
