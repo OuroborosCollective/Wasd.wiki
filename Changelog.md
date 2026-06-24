@@ -6,6 +6,9 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **deterministic visual asset ordering** — 2026-06-24 · `2fc67b5`
+- **harden client 2d renderer gates** — 2026-06-24 · `840b783`
+- **add client 2d render check** — 2026-06-24 · `fea62ff`
 - **add June 24 2026 changelog entry (#2178)** — 2026-06-24 · `282dc6d`
 - **client 2d world renderer** — 2026-06-24 · `f190f54`
 - **add June 23 2026 changelog (#2174)** — 2026-06-23 · `c951b7b`
@@ -33,12 +36,9 @@
 - **Rename mintlify.json to docs.json (#2156)** — 2026-06-21 · `c666b67`
 - **Rename mintlify.json to docs.json for Mintlify compatibility** — 2026-06-21 · `4fe41d4`
 - **Fix Mintlify paths** — 2026-06-21 · `9602b1c`
-- **Fix Mintlify navigation paths and internal links** — 2026-06-21 · `01f7516`
-- **Add Mintlify documentation** — 2026-06-21 · `f667f76`
-- **Add Mintlify product documentation for Areloria WASD** — 2026-06-21 · `c391331`
 
 ---
 
-**Generated:** 2026-06-24T03:49:47.204Z
+**Generated:** 2026-06-24T13:46:39.031Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
