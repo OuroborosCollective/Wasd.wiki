@@ -35,6 +35,7 @@ graph TD
         C_ArelorianStitchHud["Arelorian Stitch Hud"]
         C_CyberZenLoginGate["Cyber Zen Login Gate"]
         C_DeterministicWorldIsoApp["Deterministic World Iso App"]
+        C_DeterministicWorldIsoAppFuture["Deterministic World Iso App Future"]
         C_KenneyUiLiveSkinBadge["Kenney Ui Live Skin Badge"]
         C_LiveRealityBridge["Live Reality Bridge"]
         C_MobileMovePad["Mobile Move Pad"]
@@ -44,7 +45,6 @@ graph TD
         C_SelfHealWorkshopPanel["Self Heal Workshop Panel"]
         C_ViewportController["Viewport Controller"]
         C_WorldHeartMonitor["World Heart Monitor"]
-        C_AssetManifest["Asset Manifest"]
     end
 
     subgraph "Shared (@wasd/shared)"
@@ -106,7 +106,7 @@ Browser Client (3D/2D)
 | Layer | Modules |
 |-------|--------|
 | Server | 1387 |
-| Client 2D | 262 |
+| Client 2D | 264 |
 | Shared | 42 |
 
 ### Server Architecture
@@ -130,4 +130,4 @@ Browser Client (3D/2D)
 
 ---
 
-**Generated**: 2026-06-23T06:47:17.882Z
+**Generated**: 2026-06-24T03:49:47.196Z

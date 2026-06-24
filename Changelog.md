@@ -6,6 +6,8 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **add June 24 2026 changelog entry (#2178)** — 2026-06-24 · `282dc6d`
+- **client 2d world renderer** — 2026-06-24 · `f190f54`
 - **add June 23 2026 changelog (#2174)** — 2026-06-23 · `c951b7b`
 - **satisfy stateless determinism audit (#2173)** — 2026-06-23 · `b7c2c59`
 - **add server-authoritative camp quest delivery (#2143)** — 2026-06-23 · `8557dbd`
@@ -34,11 +36,9 @@
 - **Fix Mintlify navigation paths and internal links** — 2026-06-21 · `01f7516`
 - **Add Mintlify documentation** — 2026-06-21 · `f667f76`
 - **Add Mintlify product documentation for Areloria WASD** — 2026-06-21 · `c391331`
-- **bump the npm-patch-minor-safe group with 25 updates (#2149)** — 2026-06-21 · `2353525`
-- **server typecheck adapters** — 2026-06-20 · `7c72166`
 
 ---
 
-**Generated:** 2026-06-23T06:47:17.891Z
+**Generated:** 2026-06-24T03:49:47.204Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
