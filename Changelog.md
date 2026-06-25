@@ -6,6 +6,8 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **standardized gameplay window close buttons (#2195)** — 2026-06-25 · `46c2c66`
+- **Standardized Gameplay Window Close Buttons (#2189)** — 2026-06-25 · `60216f8`
 - **HUD bridge for the 2D client (#2192)** — 2026-06-25 · `209ba05`
 - **bridge client 2d renderer to HUD runtime (#2186)** — 2026-06-25 · `541e870`
 - **log deterministic visual asset ordering fix (#2187)** — 2026-06-24 · `d6db5ae`
@@ -34,11 +36,9 @@
 - **Fix navigation to use object format instead of array** — 2026-06-21 · `2df69e6`
 - **Fix docs.json with navigation and colors (#2158)** — 2026-06-21 · `8ee00f1`
 - **Fix docs.json structure with navigation and colors** — 2026-06-21 · `838f86d`
-- **Use valid Mintlify theme 'mint' (#2157)** — 2026-06-21 · `2907ae6`
-- **Use valid Mintlify theme 'mint' instead of hex color** — 2026-06-21 · `3172b48`
 
 ---
 
-**Generated:** 2026-06-25T09:04:55.056Z
+**Generated:** 2026-06-25T09:30:31.258Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
