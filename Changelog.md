@@ -6,6 +6,8 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **snapshot interpolation and causal catchup panel (#2218)** — 2026-06-26 · `bb29e77`
+- **implement snapshot interpolation, stale-state overlay, and CausalCatchup panel (#2217)** — 2026-06-26 · `489df2a`
 - **ARE audit pass updates for June 26 (#2216)** — 2026-06-26 · `78fab52`
 - **truth-source gates, NPC traces, navigation hardening (#2215)** — 2026-06-26 · `f9a6e20`
 - **region pressure and causal catchup (#2212)** — 2026-06-26 · `ef5c874`
@@ -34,11 +36,9 @@
 - **harden catchup numeric guards** — 2026-06-24 · `82ebce0`
 - **harden pressure planner numeric guards** — 2026-06-24 · `349e992`
 - **cover causal catchup compression** — 2026-06-24 · `fa35b4a`
-- **cover deterministic region pressure planner** — 2026-06-24 · `89cd670`
-- **add deterministic causal catchup compressor** — 2026-06-24 · `ddf11a5`
 
 ---
 
-**Generated:** 2026-06-26T12:20:05.040Z
+**Generated:** 2026-06-26T13:57:22.394Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
