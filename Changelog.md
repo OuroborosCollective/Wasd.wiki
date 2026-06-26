@@ -6,6 +6,7 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **ARE audit pass updates for June 26 (#2216)** — 2026-06-26 · `78fab52`
 - **truth-source gates, NPC traces, navigation hardening (#2215)** — 2026-06-26 · `f9a6e20`
 - **region pressure and causal catchup (#2212)** — 2026-06-26 · `ef5c874`
 - **make client 2d HUD consume renderer truth (#2198)** — 2026-06-26 · `08d29ae`
@@ -35,10 +36,9 @@
 - **cover causal catchup compression** — 2026-06-24 · `fa35b4a`
 - **cover deterministic region pressure planner** — 2026-06-24 · `89cd670`
 - **add deterministic causal catchup compressor** — 2026-06-24 · `ddf11a5`
-- **add causal catchup contracts** — 2026-06-24 · `db5f4c7`
 
 ---
 
-**Generated:** 2026-06-26T12:16:46.730Z
+**Generated:** 2026-06-26T12:20:05.040Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
