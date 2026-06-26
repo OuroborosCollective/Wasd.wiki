@@ -6,6 +6,7 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **truth-source gates, NPC traces, navigation hardening (#2215)** — 2026-06-26 · `f9a6e20`
 - **region pressure and causal catchup (#2212)** — 2026-06-26 · `ef5c874`
 - **make client 2d HUD consume renderer truth (#2198)** — 2026-06-26 · `08d29ae`
 - **add deterministic region pressure and causal catchup runtime (#2181)** — 2026-06-26 · `42af5f5`
@@ -35,10 +36,9 @@
 - **cover deterministic region pressure planner** — 2026-06-24 · `89cd670`
 - **add deterministic causal catchup compressor** — 2026-06-24 · `ddf11a5`
 - **add causal catchup contracts** — 2026-06-24 · `db5f4c7`
-- **add deterministic region pressure planner** — 2026-06-24 · `aee5da5`
 
 ---
 
-**Generated:** 2026-06-26T04:51:56.866Z
+**Generated:** 2026-06-26T12:16:46.730Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
