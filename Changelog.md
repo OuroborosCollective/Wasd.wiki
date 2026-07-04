@@ -6,6 +6,14 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **align health and server protocol** — 2026-07-04 · `5850d63`
+- **require authenticated finance identity (#2242)** — 2026-07-03 · `44210a6`
+- **secure warfront player actions (#2241)** — 2026-07-03 · `cd99648`
+- **localize character creation onboarding (#2240)** — 2026-07-03 · `3920504`
+- **Standardize quest progress bars and improve button accessibility (#2235)** — 2026-07-03 · `149e7bf`
+- **Protect Agora monitor API with admin auth (#2227)** — 2026-07-03 · `c2b41b7`
+- **optimize RecipeMatcher.match (#2234)** — 2026-07-03 · `224f8c2`
+- **runtime diagnostics layer (dependency graph & root-cause analysis) (#2221)** — 2026-06-26 · `9ee17a2`
 - **snapshot interpolation and causal catchup panel (#2218)** — 2026-06-26 · `bb29e77`
 - **implement snapshot interpolation, stale-state overlay, and CausalCatchup panel (#2217)** — 2026-06-26 · `489df2a`
 - **ARE audit pass updates for June 26 (#2216)** — 2026-06-26 · `78fab52`
@@ -28,17 +36,9 @@
 - **log deterministic visual asset ordering fix (#2187)** — 2026-06-24 · `d6db5ae`
 - **deterministic visual asset ordering** — 2026-06-24 · `2fc67b5`
 - **harden client 2d renderer gates** — 2026-06-24 · `840b783`
-- **add client 2d render check** — 2026-06-24 · `fea62ff`
-- **add render-only sync state overlay** — 2026-06-24 · `b875df1`
-- **route catchup summaries as render-only events** — 2026-06-24 · `acacca5`
-- **add causal catchup side-channel protocol** — 2026-06-24 · `729297f`
-- **harden observation distance guards** — 2026-06-24 · `bfc015c`
-- **harden catchup numeric guards** — 2026-06-24 · `82ebce0`
-- **harden pressure planner numeric guards** — 2026-06-24 · `349e992`
-- **cover causal catchup compression** — 2026-06-24 · `fa35b4a`
 
 ---
 
-**Generated:** 2026-06-26T13:57:22.394Z
+**Generated:** 2026-07-04T00:09:07.523Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
