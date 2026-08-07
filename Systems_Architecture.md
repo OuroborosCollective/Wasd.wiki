@@ -57,7 +57,7 @@ graph TD
         P_Constants["Constants"]
         P_AREEngineBox["A R E Engine Box"]
         P_Index["Index"]
-        P_FixedPoint["Fixed Point"]
+        P_Intents["Intents"]
     end
 ```
 
@@ -105,9 +105,9 @@ Browser Client (3D/2D)
 
 | Layer | Modules |
 |-------|--------|
-| Server | 1397 |
-| Client 2D | 272 |
-| Shared | 42 |
+| Server | 1422 |
+| Client 2D | 277 |
+| Shared | 43 |
 
 ### Server Architecture
 
@@ -126,8 +126,8 @@ Browser Client (3D/2D)
 | A I Service Skill Tool | 5 |
 | Autonomous Bugfix Agent | 3 |
 
-*... and 1387 more*
+*... and 1412 more*
 
 ---
 
-**Generated**: 2026-07-04T00:09:07.513Z
+**Generated**: 2026-08-07T19:01:01.489Z

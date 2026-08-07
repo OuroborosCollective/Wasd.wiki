@@ -6,9 +6,9 @@
 
 | Layer | Module Count |
 |-------|-------------|
-| Server | 1397 |
-| Client 2D | 272 |
-| Shared | 42 |
+| Server | 1422 |
+| Client 2D | 277 |
+| Shared | 43 |
 
 ## System Graph
 
@@ -65,7 +65,7 @@ graph TD
         P_Constants["Constants"]
         P_AREEngineBox["A R E Engine Box"]
         P_Index["Index"]
-        P_FixedPoint["Fixed Point"]
+        P_Intents["Intents"]
     end
 ```
 
@@ -91,8 +91,8 @@ graph TD
 | A I Service | `/server/src/ai/services/AIService.ts` |
 | Oracle Endpoint | `/server/src/api/OracleEndpoint.ts` |
 
-*... and 1382 more modules*
+*... and 1407 more modules*
 
 ---
 
-**Generated:** 2026-07-04T00:09:07.623Z
+**Generated:** 2026-08-07T19:01:01.580Z
