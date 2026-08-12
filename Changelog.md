@@ -4,8 +4,10 @@
 
 ## Recent Changes
 
-*Latest 22 project changes from 30 eligible commits.*
+*Latest 24 project changes from 30 eligible commits.*
 
+- **record node runtime digest gate (#2487)** — 2026-08-12 · `c256145`
+- **Merge remote-tracking branch 'origin/main' into audit/node-runtime-security-gate** — 2026-08-12 · `c1e4023`
 - **audit runtime evidence and replay boundaries (#2485)** — 2026-08-12 · `24a9c71`
 - **Merge remote-tracking branch 'origin/main' into audit/runtime-evidence-replay** — 2026-08-12 · `73dd306`
 - **persist canonical delta consumption and replay safety (#2489)** — 2026-08-12 · `add48bb`
@@ -31,6 +33,6 @@
 
 ---
 
-**Generated:** 2026-08-12T16:51:16.834Z
+**Generated:** 2026-08-12T16:55:56.838Z
 **Commits analyzed:** 30
-**Project commits listed:** 22
+**Project commits listed:** 24
