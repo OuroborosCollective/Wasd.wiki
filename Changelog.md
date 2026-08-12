@@ -4,14 +4,23 @@
 
 ## Recent Changes
 
-*Latest 30 project changes from 30 eligible commits.*
+*Latest 28 project changes from 30 eligible commits.*
 
+- **record TypeScript baseline gate (#2486)** — 2026-08-12 · `747ca8a`
+- **Merge remote-tracking branch 'origin/main' into audit/typescript-toolchain-gate** — 2026-08-12 · `b344880`
+- **verify persisted receipt integrity (#2494)** — 2026-08-12 · `b6df81f`
+- **Merge remote-tracking branch 'origin/main' into fix/crafting-receipt-integrity-replay** — 2026-08-12 · `09d0bc3`
+- **prove 3D worldSurface authoritative rendering (#2495)** — 2026-08-12 · `6bc344b`
+- **Merge remote-tracking branch 'origin/main' into test/world-surface-renderer-evidence** — 2026-08-12 · `cf77450`
 - **enforce authoritative discovery and surface overlays (#2484)** — 2026-08-12 · `f618fa5`
 - **Merge remote-tracking branch 'origin/main' into fix/authoritative-world-overlay** — 2026-08-12 · `cd6eaf7`
 - **restore runtime evidence typecheck (#2491)** — 2026-08-12 · `334ce84`
-- **classify empty snapshot evidence honestly** — 2026-08-12 · `013294c`
-- **import runtime evidence layer type** — 2026-08-12 · `5325fa3`
+- **classify empty snapshot evidence honestly** — 2026-08-12 · `f003341`
+- **import runtime evidence layer type** — 2026-08-12 · `c007f89`
+- **verify persisted receipt integrity** — 2026-08-12 · `402fb84`
+- **render authoritative surface-only facts** — 2026-08-12 · `ce61104`
 - **keep discovery determinism guard comment-safe** — 2026-08-12 · `4e27f3f`
+- **record TypeScript toolchain baseline gate** — 2026-08-12 · `00511c3`
 - **record authoritative world surface adapter status** — 2026-08-12 · `12ee850`
 - **defer sovereign auth issue pending source mirror** — 2026-08-12 · `06a4755`
 - **enforce discovery contract and render surface overlay** — 2026-08-12 · `ca1c762`
@@ -25,20 +34,9 @@
 - **Runtime evidence chain & 2D/3D parity verifier (#2469) (#2479)** — 2026-08-12 · `dfb0479`
 - **Add donor license & asset safety matrix (#2468) (#2478)** — 2026-08-12 · `2cdb798`
 - **Audit & normalize chunk/Kappa/discovery contracts (#2466) (#2477)** — 2026-08-12 · `62d02e2`
-- **Add shared WorldOverlayModel types & 3D snapshot bridge for parity (#2464) (#2476)** — 2026-08-12 · `8833f31`
-- **Add authoritative WorldOverlayModel and repair 2D overlay truth path (#2465) (#2475)** — 2026-08-12 · `3b9adda`
-- **close CloudCraft donor license safety gate (#2468) (#2473)** — 2026-08-12 · `0b579d8`
-- **Fix timing attack in leaderboard refresh route (#2463)** — 2026-08-11 · `9490f58`
-- **couple LayerPersistenceQueue to real persistence + readback/rehydrate (#2457) (#2472)** — 2026-08-11 · `5f53e49`
-- **optimize hot-path snapshot sorting using relational comparisons (#2462)** — 2026-08-11 · `bb8163d`
-- **unify NPC + player intents over ServerCanonicalIntent (AIM-77) (#2471)** — 2026-08-11 · `07cddd2`
-- **fold actor state into canonical world hash (AIM-104) (#2470)** — 2026-08-11 · `4a6f739`
-- **route player movement into deterministic tick (AIM-103) (#2467)** — 2026-08-11 · `8f4b21d`
-- **fail closed on missing Green-State evidence (#2460)** — 2026-08-11 · `50d87b2`
-- **Accessibility & Tooltips for Faction Standing (#2452)** — 2026-08-11 · `67278a3`
 
 ---
 
-**Generated:** 2026-08-12T15:00:01.779Z
+**Generated:** 2026-08-12T16:03:53.939Z
 **Commits analyzed:** 30
-**Project commits listed:** 30
+**Project commits listed:** 28
