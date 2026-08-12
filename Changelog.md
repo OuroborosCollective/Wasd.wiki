@@ -4,8 +4,10 @@
 
 ## Recent Changes
 
-*Latest 23 project changes from 30 eligible commits.*
+*Latest 22 project changes from 30 eligible commits.*
 
+- **audit runtime evidence and replay boundaries (#2485)** — 2026-08-12 · `24a9c71`
+- **Merge remote-tracking branch 'origin/main' into audit/runtime-evidence-replay** — 2026-08-12 · `73dd306`
 - **persist canonical delta consumption and replay safety (#2489)** — 2026-08-12 · `add48bb`
 - **Merge remote-tracking branch 'origin/main' into fix/canonical-loot-consumer-e2e** — 2026-08-12 · `e5b7470`
 - **index current deterministic contract and gates (#2493)** — 2026-08-12 · `2f892f4`
@@ -26,12 +28,9 @@
 - **verify persisted receipt integrity** — 2026-08-12 · `402fb84`
 - **index deterministic contract on current main** — 2026-08-12 · `21e206c`
 - **render authoritative surface-only facts** — 2026-08-12 · `ce61104`
-- **persist canonical delta consumption and replay safety** — 2026-08-12 · `b52857a`
-- **keep discovery determinism guard comment-safe** — 2026-08-12 · `4e27f3f`
-- **define cloudcraft runtime evidence plan** — 2026-08-12 · `ca45a92`
 
 ---
 
-**Generated:** 2026-08-12T16:43:14.917Z
+**Generated:** 2026-08-12T16:51:16.834Z
 **Commits analyzed:** 30
-**Project commits listed:** 23
+**Project commits listed:** 22
