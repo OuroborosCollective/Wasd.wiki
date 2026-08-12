@@ -6,6 +6,8 @@
 
 *Latest 24 project changes from 30 eligible commits.*
 
+- **map authoritative mutation coverage (#2490)** — 2026-08-12 · `d1b3d18`
+- **Merge remote-tracking branch 'origin/main' into docs/ui-mutation-coverage-gate** — 2026-08-12 · `b240cdf`
 - **record node runtime digest gate (#2487)** — 2026-08-12 · `c256145`
 - **Merge remote-tracking branch 'origin/main' into audit/node-runtime-security-gate** — 2026-08-12 · `c1e4023`
 - **audit runtime evidence and replay boundaries (#2485)** — 2026-08-12 · `24a9c71`
@@ -28,11 +30,9 @@
 - **classify empty snapshot evidence honestly** — 2026-08-12 · `f003341`
 - **import runtime evidence layer type** — 2026-08-12 · `c007f89`
 - **verify persisted receipt integrity** — 2026-08-12 · `402fb84`
-- **index deterministic contract on current main** — 2026-08-12 · `21e206c`
-- **render authoritative surface-only facts** — 2026-08-12 · `ce61104`
 
 ---
 
-**Generated:** 2026-08-12T16:55:56.838Z
+**Generated:** 2026-08-12T17:00:49.252Z
 **Commits analyzed:** 30
 **Project commits listed:** 24
