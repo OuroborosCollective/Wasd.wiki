@@ -6,6 +6,11 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **Runtime evidence chain & 2D/3D parity verifier (#2469) (#2479)** — 2026-08-12 · `dfb0479`
+- **Add donor license & asset safety matrix (#2468) (#2478)** — 2026-08-12 · `2cdb798`
+- **Audit & normalize chunk/Kappa/discovery contracts (#2466) (#2477)** — 2026-08-12 · `62d02e2`
+- **Add shared WorldOverlayModel types & 3D snapshot bridge for parity (#2464) (#2476)** — 2026-08-12 · `8833f31`
+- **Add authoritative WorldOverlayModel and repair 2D overlay truth path (#2465) (#2475)** — 2026-08-12 · `3b9adda`
 - **close CloudCraft donor license safety gate (#2468) (#2473)** — 2026-08-12 · `0b579d8`
 - **Fix timing attack in leaderboard refresh route (#2463)** — 2026-08-11 · `9490f58`
 - **couple LayerPersistenceQueue to real persistence + readback/rehydrate (#2457) (#2472)** — 2026-08-11 · `5f53e49`
@@ -31,14 +36,9 @@
 - **CraftingPanel UX and Accessibility Enhancement (#2439)** — 2026-08-08 · `e94457e`
 - **Update weapon assets (#2437)** — 2026-08-08 · `c2ab672`
 - **Update biome atlas public assets (#2436)** — 2026-08-08 · `4dc8ec6`
-- **upgrade Node.js to 22.23.2 for July 2026 security releases (#2434)** — 2026-08-07 · `615a934`
-- **Add stateful loading states and ARIA busy attributes to inventory selling buttons (#2427)** — 2026-08-05 · `729dab7`
-- **CampTradePanel UX & Accessibility Enhancements (#2426)** — 2026-08-05 · `9fdac80`
-- **Merge branch 'main' into palette-camp-trade-ux-enhancements-550267864404442650** — 2026-08-05 · `8fc2bcf`
-- **Optimize WorldStateRegistry state cloning via hybrid approach (#2425)** — 2026-08-05 · `29e0d78`
 
 ---
 
-**Generated:** 2026-08-11T23:58:43.253Z
+**Generated:** 2026-08-12T00:08:30.494Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
