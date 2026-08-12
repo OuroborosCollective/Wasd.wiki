@@ -4,8 +4,15 @@
 
 ## Recent Changes
 
-*Latest 24 project changes from 30 eligible commits.*
+*Latest 25 project changes from 30 eligible commits.*
 
+- **bind runtime to release commit (#2498)** — 2026-08-12 · `555f240`
+- **record vps runtime evidence gaps** — 2026-08-12 · `323ca9d`
+- **Merge remote-tracking branch 'origin/main' into fix/vps-release-sha-evidence** — 2026-08-12 · `04b35cc`
+- **require real 3D production artifact (#2497)** — 2026-08-12 · `00cfe50`
+- **bind runtime to release commit** — 2026-08-12 · `38bf02e`
+- **verify 3d client readiness** — 2026-08-12 · `cb7bc93`
+- **require real 3d production artifact** — 2026-08-12 · `de81deb`
 - **map authoritative mutation coverage (#2490)** — 2026-08-12 · `d1b3d18`
 - **Merge remote-tracking branch 'origin/main' into docs/ui-mutation-coverage-gate** — 2026-08-12 · `b240cdf`
 - **record node runtime digest gate (#2487)** — 2026-08-12 · `c256145`
@@ -24,15 +31,9 @@
 - **Merge remote-tracking branch 'origin/main' into fix/crafting-receipt-integrity-replay** — 2026-08-12 · `09d0bc3`
 - **prove 3D worldSurface authoritative rendering (#2495)** — 2026-08-12 · `6bc344b`
 - **Merge remote-tracking branch 'origin/main' into test/world-surface-renderer-evidence** — 2026-08-12 · `cf77450`
-- **enforce authoritative discovery and surface overlays (#2484)** — 2026-08-12 · `f618fa5`
-- **Merge remote-tracking branch 'origin/main' into fix/authoritative-world-overlay** — 2026-08-12 · `cd6eaf7`
-- **restore runtime evidence typecheck (#2491)** — 2026-08-12 · `334ce84`
-- **classify empty snapshot evidence honestly** — 2026-08-12 · `f003341`
-- **import runtime evidence layer type** — 2026-08-12 · `c007f89`
-- **verify persisted receipt integrity** — 2026-08-12 · `402fb84`
 
 ---
 
-**Generated:** 2026-08-12T17:00:49.252Z
+**Generated:** 2026-08-12T18:40:41.690Z
 **Commits analyzed:** 30
-**Project commits listed:** 24
+**Project commits listed:** 25
