@@ -4,8 +4,10 @@
 
 ## Recent Changes
 
-*Latest 25 project changes from 30 eligible commits.*
+*Latest 23 project changes from 30 eligible commits.*
 
+- **persist canonical delta consumption and replay safety (#2489)** — 2026-08-12 · `add48bb`
+- **Merge remote-tracking branch 'origin/main' into fix/canonical-loot-consumer-e2e** — 2026-08-12 · `e5b7470`
 - **index current deterministic contract and gates (#2493)** — 2026-08-12 · `2f892f4`
 - **Merge remote-tracking branch 'origin/main' into docs/current-deterministic-contract-index** — 2026-08-12 · `2b2f450`
 - **define runtime evidence and parity plan (#2488)** — 2026-08-12 · `cd5a435`
@@ -24,16 +26,12 @@
 - **verify persisted receipt integrity** — 2026-08-12 · `402fb84`
 - **index deterministic contract on current main** — 2026-08-12 · `21e206c`
 - **render authoritative surface-only facts** — 2026-08-12 · `ce61104`
+- **persist canonical delta consumption and replay safety** — 2026-08-12 · `b52857a`
 - **keep discovery determinism guard comment-safe** — 2026-08-12 · `4e27f3f`
 - **define cloudcraft runtime evidence plan** — 2026-08-12 · `ca45a92`
-- **record TypeScript toolchain baseline gate** — 2026-08-12 · `00511c3`
-- **record authoritative world surface adapter status** — 2026-08-12 · `12ee850`
-- **defer sovereign auth issue pending source mirror** — 2026-08-12 · `06a4755`
-- **enforce discovery contract and render surface overlay** — 2026-08-12 · `ca1c762`
-- **Optimize PersistenceManager testConnection (#2483)** — 2026-08-12 · `dad5797`
 
 ---
 
-**Generated:** 2026-08-12T16:25:20.464Z
+**Generated:** 2026-08-12T16:43:14.917Z
 **Commits analyzed:** 30
-**Project commits listed:** 25
+**Project commits listed:** 23
