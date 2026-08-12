@@ -4,8 +4,11 @@
 
 ## Recent Changes
 
-*Latest 25 project changes from 30 eligible commits.*
+*Latest 26 project changes from 30 eligible commits.*
 
+- **add revision-bound VPS evidence gates (#2499)** — 2026-08-12 · `b60209d`
+- **keep docker verifier within build context** — 2026-08-12 · `675a635`
+- **add revision-bound vps evidence gates** — 2026-08-12 · `d6fa1c7`
 - **bind runtime to release commit (#2498)** — 2026-08-12 · `555f240`
 - **record vps runtime evidence gaps** — 2026-08-12 · `323ca9d`
 - **Merge remote-tracking branch 'origin/main' into fix/vps-release-sha-evidence** — 2026-08-12 · `04b35cc`
@@ -29,11 +32,9 @@
 - **Merge remote-tracking branch 'origin/main' into audit/typescript-toolchain-gate** — 2026-08-12 · `b344880`
 - **verify persisted receipt integrity (#2494)** — 2026-08-12 · `b6df81f`
 - **Merge remote-tracking branch 'origin/main' into fix/crafting-receipt-integrity-replay** — 2026-08-12 · `09d0bc3`
-- **prove 3D worldSurface authoritative rendering (#2495)** — 2026-08-12 · `6bc344b`
-- **Merge remote-tracking branch 'origin/main' into test/world-surface-renderer-evidence** — 2026-08-12 · `cf77450`
 
 ---
 
-**Generated:** 2026-08-12T18:40:41.690Z
+**Generated:** 2026-08-12T19:09:36.930Z
 **Commits analyzed:** 30
-**Project commits listed:** 25
+**Project commits listed:** 26
