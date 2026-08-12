@@ -6,6 +6,8 @@
 
 *Latest 28 project changes from 30 eligible commits.*
 
+- **define runtime evidence and parity plan (#2488)** — 2026-08-12 · `cd5a435`
+- **Merge remote-tracking branch 'origin/main' into docs/cloudcraft-runtime-evidence-plan** — 2026-08-12 · `16aa1f9`
 - **record TypeScript baseline gate (#2486)** — 2026-08-12 · `747ca8a`
 - **Merge remote-tracking branch 'origin/main' into audit/typescript-toolchain-gate** — 2026-08-12 · `b344880`
 - **verify persisted receipt integrity (#2494)** — 2026-08-12 · `b6df81f`
@@ -20,6 +22,7 @@
 - **verify persisted receipt integrity** — 2026-08-12 · `402fb84`
 - **render authoritative surface-only facts** — 2026-08-12 · `ce61104`
 - **keep discovery determinism guard comment-safe** — 2026-08-12 · `4e27f3f`
+- **define cloudcraft runtime evidence plan** — 2026-08-12 · `ca45a92`
 - **record TypeScript toolchain baseline gate** — 2026-08-12 · `00511c3`
 - **record authoritative world surface adapter status** — 2026-08-12 · `12ee850`
 - **defer sovereign auth issue pending source mirror** — 2026-08-12 · `06a4755`
@@ -31,12 +34,9 @@
 - **Polish 2D Game Client Chat Window micro-UX and accessibility (#2461)** — 2026-08-12 · `9ab38d5`
 - **Faction Standing Accessibility and Tooltips (#2454)** — 2026-08-12 · `4c34525`
 - **Merge branch 'main' into palette/faction-standing-ux-10408788824427771104** — 2026-08-12 · `e2654c8`
-- **Runtime evidence chain & 2D/3D parity verifier (#2469) (#2479)** — 2026-08-12 · `dfb0479`
-- **Add donor license & asset safety matrix (#2468) (#2478)** — 2026-08-12 · `2cdb798`
-- **Audit & normalize chunk/Kappa/discovery contracts (#2466) (#2477)** — 2026-08-12 · `62d02e2`
 
 ---
 
-**Generated:** 2026-08-12T16:03:53.939Z
+**Generated:** 2026-08-12T16:18:16.412Z
 **Commits analyzed:** 30
 **Project commits listed:** 28
