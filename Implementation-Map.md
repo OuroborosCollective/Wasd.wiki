@@ -6,8 +6,8 @@
 
 | Layer | Module Count |
 |-------|-------------|
-| Server | 1438 |
-| Client 2D | 291 |
+| Server | 1450 |
+| Client 2D | 292 |
 | Shared | 52 |
 
 ## System Graph
@@ -46,13 +46,13 @@ graph TD
         C_DeterministicWorldIsoAppFuture["Deterministic World Iso App Future"]
         C_DeterministicWorldIsoAppHudBridge["Deterministic World Iso App Hud Bridge"]
         C_KenneyUiLiveSkinBadge["Kenney Ui Live Skin Badge"]
+        C_LiveAuthoritativeWorld2D["Live Authoritative World2 D"]
         C_LiveRealityBridge["Live Reality Bridge"]
         C_MobileMovePad["Mobile Move Pad"]
         C_ModuleRegistry["Module Registry"]
         C_ModuleRegistryPanel["Module Registry Panel"]
         C_PixiModuleInspector["Pixi Module Inspector"]
         C_SelfHealWorkshopPanel["Self Heal Workshop Panel"]
-        C_ViewportController["Viewport Controller"]
     end
 
     subgraph "Shared (@wasd/shared)"
@@ -91,8 +91,8 @@ graph TD
 | A I Service | `/server/src/ai/services/AIService.ts` |
 | Oracle Endpoint | `/server/src/api/OracleEndpoint.ts` |
 
-*... and 1423 more modules*
+*... and 1435 more modules*
 
 ---
 
-**Generated:** 2026-08-12T19:09:37.031Z
+**Generated:** 2026-08-19T04:14:31.171Z

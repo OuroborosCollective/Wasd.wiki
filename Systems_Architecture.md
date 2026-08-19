@@ -38,13 +38,13 @@ graph TD
         C_DeterministicWorldIsoAppFuture["Deterministic World Iso App Future"]
         C_DeterministicWorldIsoAppHudBridge["Deterministic World Iso App Hud Bridge"]
         C_KenneyUiLiveSkinBadge["Kenney Ui Live Skin Badge"]
+        C_LiveAuthoritativeWorld2D["Live Authoritative World2 D"]
         C_LiveRealityBridge["Live Reality Bridge"]
         C_MobileMovePad["Mobile Move Pad"]
         C_ModuleRegistry["Module Registry"]
         C_ModuleRegistryPanel["Module Registry Panel"]
         C_PixiModuleInspector["Pixi Module Inspector"]
         C_SelfHealWorkshopPanel["Self Heal Workshop Panel"]
-        C_ViewportController["Viewport Controller"]
     end
 
     subgraph "Shared (@wasd/shared)"
@@ -105,8 +105,8 @@ Browser Client (3D/2D)
 
 | Layer | Modules |
 |-------|--------|
-| Server | 1438 |
-| Client 2D | 291 |
+| Server | 1450 |
+| Client 2D | 292 |
 | Shared | 52 |
 
 ### Server Architecture
@@ -126,8 +126,8 @@ Browser Client (3D/2D)
 | A I Service Skill Tool | 5 |
 | Autonomous Bugfix Agent | 3 |
 
-*... and 1428 more*
+*... and 1440 more*
 
 ---
 
-**Generated**: 2026-08-12T19:09:36.921Z
+**Generated**: 2026-08-19T04:14:31.055Z
