@@ -6,6 +6,13 @@
 
 *Latest 26 project changes from 30 eligible commits.*
 
+- **add read-only WASD source ledger** — 2026-08-29 · `e39ee9b`
+- **bump vite from 5.4.21 to 6.4.2 in /portal in the npm_and_yarn group across 1 directory (#1884)** — 2026-08-26 · `a4d9943`
+- **Improve ToastStack notification accessibility (#2705)** — 2026-08-26 · `6849714`
+- **expose authoritative world boot status (#2704)** — 2026-08-26 · `c75fc3f`
+- **improve CraftingWindow pending request state feedback (#2694)** — 2026-08-26 · `c2be292`
+- **Optimize crafting recipe listing and string sorting (#2688)** — 2026-08-26 · `4faca21`
+- **cover concurrency and failure edge cases (#2687)** — 2026-08-26 · `ea7d9e9`
 - **gate readiness on 2d runtime (#2703)** — 2026-08-26 · `f480a2d`
 - **gate readiness on 2d runtime** — 2026-08-26 · `e82de07`
 - **bind ouroboros status runtime (#2702)** — 2026-08-26 · `b4d1fee`
@@ -25,16 +32,9 @@
 - **hydrate required world seed (#2692)** — 2026-08-26 · `756692b`
 - **hydrate required world seed** — 2026-08-25 · `01a02b3`
 - **hydrate runtime env on canonical path (#2691)** — 2026-08-26 · `8dc2a0f`
-- **hydrate runtime env on canonical path** — 2026-08-25 · `6da785a`
-- **initialize populated installer path (#2690)** — 2026-08-26 · `9181d91`
-- **initialize populated installer path** — 2026-08-25 · `db14b2e`
-- **honor canonical installer path (#2689)** — 2026-08-26 · `e362fba`
-- **honor canonical installer path** — 2026-08-25 · `aaed5c4`
-- **enforce canonical NPC defeat context (#2686)** — 2026-08-25 · `4a0b696`
-- **require canonical context for npc defeat drops** — 2026-08-25 · `39cf7f0`
 
 ---
 
-**Generated:** 2026-08-26T14:43:37.356Z
+**Generated:** 2026-08-29T15:31:45.053Z
 **Commits analyzed:** 30
 **Project commits listed:** 26
