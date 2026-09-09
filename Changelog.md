@@ -6,6 +6,7 @@
 
 *Latest 30 project changes from 30 eligible commits.*
 
+- **rule-gated NPC action gateway (#2843)** — 2026-09-09 · `b54eb96`
 - **WASD-owned confirmed NPC multi-memory capsule (AIM-292) (#2842)** — 2026-09-09 · `ddce591`
 - **verify every retained memory assertion against source receipts** — 2026-09-09 · `68cc367`
 - **own confirmed NPC multi-memory rules in reproducible WASD capsule (AIM-292)** — 2026-09-09 · `936f487`
@@ -35,10 +36,9 @@
 - **expose authoritative world boot status (#2704)** — 2026-08-26 · `c75fc3f`
 - **improve CraftingWindow pending request state feedback (#2694)** — 2026-08-26 · `c2be292`
 - **Optimize crafting recipe listing and string sorting (#2688)** — 2026-08-26 · `4faca21`
-- **cover concurrency and failure edge cases (#2687)** — 2026-08-26 · `ea7d9e9`
 
 ---
 
-**Generated:** 2026-09-09T07:40:23.288Z
+**Generated:** 2026-09-09T09:57:19.271Z
 **Commits analyzed:** 30
 **Project commits listed:** 30
