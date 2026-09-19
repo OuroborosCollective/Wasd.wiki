@@ -4,8 +4,15 @@
 
 ## Recent Changes
 
-*Latest 30 project changes from 30 eligible commits.*
+*Latest 28 project changes from 28 eligible commits.*
 
+- **repair AIM-293 NPC capsule toolchain** — 2026-09-19 · `002e7c3`
+- **record AIM-293 capsule toolchain repair** — 2026-09-19 · `65f9d69`
+- **align NPC capsule toolchain contract** — 2026-09-19 · `f898e75`
+- **verify NPC capsule Zod 4.6.1 toolchain** — 2026-09-19 · `d9f8420`
+- **align NPC capsule builder with frozen Zod 4.6.1** — 2026-09-19 · `bd448bb`
+- **bump the npm-patch-minor-safe group with 19 updates (#2845)** — 2026-09-13 · `eb20a85`
+- **bootstrap append-only WASD integration history (#2844)** — 2026-09-10 · `5d7cc70`
 - **rule-gated NPC action gateway (#2843)** — 2026-09-09 · `b54eb96`
 - **WASD-owned confirmed NPC multi-memory capsule (AIM-292) (#2842)** — 2026-09-09 · `ddce591`
 - **verify every retained memory assertion against source receipts** — 2026-09-09 · `68cc367`
@@ -27,18 +34,9 @@
 - **Add hover title tooltip to InteractionPrompt (#2778)** — 2026-09-08 · `3770eed`
 - **Harden PayPal endpoints against player spoofing and DoS (#2779)** — 2026-09-08 · `00a9efd`
 - **bump the npm-patch-minor-safe group with 20 updates (#2809)** — 2026-09-06 · `3282404`
-- **Delete .github/workflows/openhands-autonomous-release-agent.yml (#2745)** — 2026-08-31 · `7bd039b`
-- **bump the npm-patch-minor-safe group with 28 updates (#2733)** — 2026-08-30 · `a80df4d`
-- **centralize player identity on land and questlines** — 2026-08-29 · `e298fc0`
-- **add read-only WASD source ledger** — 2026-08-29 · `e39ee9b`
-- **bump vite from 5.4.21 to 6.4.2 in /portal in the npm_and_yarn group across 1 directory (#1884)** — 2026-08-26 · `a4d9943`
-- **Improve ToastStack notification accessibility (#2705)** — 2026-08-26 · `6849714`
-- **expose authoritative world boot status (#2704)** — 2026-08-26 · `c75fc3f`
-- **improve CraftingWindow pending request state feedback (#2694)** — 2026-08-26 · `c2be292`
-- **Optimize crafting recipe listing and string sorting (#2688)** — 2026-08-26 · `4faca21`
 
 ---
 
-**Generated:** 2026-09-09T09:57:19.271Z
-**Commits analyzed:** 30
-**Project commits listed:** 30
+**Generated:** 2026-09-19T13:54:14.358Z
+**Commits analyzed:** 28
+**Project commits listed:** 28
